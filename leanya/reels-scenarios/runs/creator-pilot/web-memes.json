@@ -1,0 +1,64 @@
+{
+  "items": [
+    {
+      "id": "C01",
+      "family": "obama-medal",
+      "text": "Обама вручает медаль самому себе",
+      "status": "trial",
+      "sources": [
+        {
+          "id": "asset",
+          "title": "Обама вручает медаль самому себе",
+          "url": "https://knowyourmeme.com/memes/obama-awards-obama-a-medal",
+          "evidence": "Пример и контекст шаблона из открытой карточки.",
+          "checked_on": "2026-12-06"
+        }
+      ]
+    },
+    {
+      "id": "C02",
+      "family": "undertaker-aj",
+      "text": "Гробовщик за спиной Эй Джей Стайлза",
+      "status": "trial",
+      "sources": [
+        {
+          "id": "asset",
+          "title": "Гробовщик за спиной Эй Джей Стайлза",
+          "url": "https://knowyourmeme.com/memes/undertaker-standing-behind-aj-styles",
+          "evidence": "Пример и контекст шаблона из открытой карточки.",
+          "checked_on": "2026-12-06"
+        }
+      ]
+    },
+    {
+      "id": "C03",
+      "family": "mike-sulley",
+      "text": "Майк Вазовски с лицом Салли",
+      "status": "trial",
+      "sources": [
+        {
+          "id": "asset",
+          "title": "Майк Вазовски с лицом Салли",
+          "url": "https://memepedia.world/majk-vazovski-s-licom-salli/",
+          "evidence": "Пример и контекст шаблона из открытой карточки.",
+          "checked_on": "2026-12-06"
+        }
+      ]
+    },
+    {
+      "id": "C04",
+      "family": "spider-men",
+      "text": "Два Человека-паука указывают друг на друга",
+      "status": "trial",
+      "sources": [
+        {
+          "id": "asset",
+          "title": "Два Человека-паука указывают друг на друга",
+          "url": "https://knowyourmeme.com/photos/2549160-spider-man-pointing-at-spider-man",
+          "evidence": "Пример и контекст шаблона из открытой карточки.",
+          "checked_on": "2026-12-06"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,343 @@
+{
+  "items": [
+    {
+      "id": "M01",
+      "status": "trial",
+      "text": "Они что-то добавляют",
+      "sources": [
+        {
+          "title": "Картинка Сталлоне",
+          "url": "https://memepedia.world/wp-content/uploads/2026/11/twr5sboe81wh1.jpeg",
+          "evidence": "Чёрно-белый кадр без дополнительной подписи.",
+          "checked_on": "2026-11-24"
+        },
+        {
+          "title": "Контекст и TikTok-примеры",
+          "url": "https://memepedia.world/oni-chto-to-dobavlyayut/",
+          "evidence": "Фразой притворно объясняют странное наблюдение. Картинка понравилась автору, конкретные монтажи на пробу.",
+          "checked_on": "2026-11-24"
+        }
+      ]
+    },
+    {
+      "id": "M08",
+      "status": "trial",
+      "text": "газява и хрумки",
+      "sources": [
+        {
+          "title": "TikTok @agentcos2cos",
+          "url": "https://urlebird.com/video/газява-и-хрумки-7707360339968412942/",
+          "evidence": "Фраза дословно в заголовке русскоязычного ролика.",
+          "checked_on": "2026-11-24"
+        },
+        {
+          "title": "TikTok @darichevsky",
+          "url": "https://tikwm.com/video/7708389129133886741.html",
+          "evidence": "Те же слова у другого автора и в комментариях. Дата на карточке 15 ноября 2026.",
+          "checked_on": "2026-11-24"
+        }
+      ]
+    },
+    {
+      "id": "M09",
+      "status": "trial",
+      "text": "Вот такая вот хуйня, собачка.",
+      "sources": [
+        {
+          "title": "Звук и кадр с собачкой",
+          "url": "https://mem.video/mem/sobaka-na-zabore-mem-so-zvukom-qp2pvzkkyv",
+          "evidence": "Карточка размечает реакцию 0:01–0:03. В этом звуке реплика без второго «вот». При самостоятельной записи сохраняем выбранную автором версию.",
+          "checked_on": "2026-11-24"
+        },
+        {
+          "title": "Употребление в TikTok",
+          "url": "https://urlebird.com/user/ms.fantassy/",
+          "evidence": "В публичной выдаче профиля есть версия подписи со вторым «вот».",
+          "checked_on": "2026-11-24"
+        }
+      ]
+    },
+    {
+      "id": "M10",
+      "status": "trial",
+      "text": "Очень необычно, зайка",
+      "sources": [
+        {
+          "title": "Картинка Элайджи Вуда и контекст",
+          "url": "https://t-j.ru/wow-zayka/",
+          "evidence": "Шаблон с сиянием и реакция, которой вежливо уходят от оценки. Мем с лета 2026.",
+          "checked_on": "2026-11-24"
+        },
+        {
+          "title": "Пример формулировки",
+          "url": "https://www.youtube.com/watch?v=vXiWV6PCzH0",
+          "evidence": "Та же формулировка есть в заголовке публичного ролика.",
+          "checked_on": "2026-11-24"
+        }
+      ]
+    },
+    {
+      "id": "M11",
+      "status": "trial",
+      "text": "И Владу",
+      "sources": [
+        {
+          "title": "Рассказ автора мема",
+          "url": "https://t-j.ru/i-vladu/",
+          "evidence": "Екатерина Войлокова показывает свою обычную порцию, затем заметно большую порцию Влада.",
+          "checked_on": "2026-11-24"
+        },
+        {
+          "title": "Пример адаптации в TikTok",
+          "url": "https://memepedia.world/glavnye-memy-avgusta-2026/",
+          "evidence": "В разделе «И Владу» приведён TikTok @lizzzaaa.beauty. Мем известен с августа.",
+          "checked_on": "2026-11-24"
+        }
+      ]
+    },
+    {
+      "id": "M12",
+      "status": "trial",
+      "text": "W завоз",
+      "sources": [
+        {
+          "title": "Betsy, Ded M · W Zavoz",
+          "url": "https://www.youtube.com/watch?v=vh5qyd9hgXE",
+          "evidence": "Формулировку предложил сам пользователь. Название трека подтверждает употребление, запись трека для ролика не требуется.",
+          "checked_on": "2026-11-24"
+        },
+        {
+          "title": "Примеры употребления в чатах",
+          "url": "https://speach.uk/terms/ww",
+          "evidence": "В словарной карточке есть публичный пример «WW завоз».",
+          "checked_on": "2026-11-24"
+        }
+      ]
+    },
+    {
+      "id": "M13",
+      "status": "trial",
+      "text": "Пожалуйста, сасло",
+      "sources": [
+        {
+          "title": "Реплика в подборке с примерами",
+          "url": "https://t.me/memolodjiya/2284",
+          "evidence": "Формулировка приведена дословно в посте о возвращении мема в TikTok.",
+          "checked_on": "2026-11-24"
+        },
+        {
+          "title": "TikTok @l.liumao",
+          "url": "https://ttanon.com/@l.liumao/video/7710479938561772831",
+          "evidence": "Карточка от 21 ноября 2026 с тегом «сасло». Используется текстовая отсылка.",
+          "checked_on": "2026-11-24"
+        }
+      ]
+    },
+    {
+      "id": "M02",
+      "status": "rejected"
+    },
+    {
+      "id": "M03",
+      "status": "rejected"
+    },
+    {
+      "id": "M04",
+      "status": "rejected"
+    },
+    {
+      "id": "M05",
+      "status": "rejected"
+    },
+    {
+      "id": "M06",
+      "status": "rejected"
+    },
+    {
+      "id": "M07",
+      "status": "rejected"
+    },
+    {
+      "id": "M14",
+      "status": "trial",
+      "text": "Мои репосты в 2025",
+      "sources": [
+        {
+          "title": "Пример формата «Мои репосты в 2025»",
+          "url": "https://t.me/memolodjiya/2478",
+          "evidence": "Ноябрьская публикация. В формате достают репосты из прошлого года и показывают, что там было.",
+          "checked_on": "2026-11-25"
+        }
+      ]
+    },
+    {
+      "id": "M15",
+      "status": "trial",
+      "text": "Гора Эверест на фоне меня",
+      "sources": [
+        {
+          "title": "Русский звук Константина Кудесника",
+          "url": "https://memepedia.world/gora-everest-na-fone-menya/",
+          "evidence": "В материале опубликована ссылка на ролик и описан шаблон с нарочитым преувеличением. Известен с весны 2026.",
+          "checked_on": "2026-11-25"
+        },
+        {
+          "title": "Вариант «Гора Эверест на фоне меня»",
+          "url": "https://www.youtube.com/watch?v=VYwfoTXkQqI",
+          "evidence": "Пример употребления крючка из русского звука.",
+          "checked_on": "2026-11-25"
+        }
+      ]
+    },
+    {
+      "id": "M16",
+      "status": "trial",
+      "text": "Зачем мне тебя обманывать?",
+      "sources": [
+        {
+          "title": "Кадры Холмс и Филдера",
+          "url": "https://memepedia.world/zachem-mne-tebya-obmanyvat/",
+          "evidence": "Формат из двух реакций. Уверенное заверение сменяется недоверчивым взглядом.",
+          "checked_on": "2026-11-25"
+        },
+        {
+          "title": "Тизер A24",
+          "url": "https://www.youtube.com/watch?v=GGJSRFWALTI",
+          "evidence": "Сцена, из которой взяты кадры. В монтаж идёт короткая картинка с русской подписью.",
+          "checked_on": "2026-11-25"
+        }
+      ]
+    },
+    {
+      "id": "M17",
+      "status": "trial",
+      "text": "Гомер Бартов выпустил",
+      "sources": [
+        {
+          "title": "Русская версия · официальный канал артиста",
+          "url": "https://www.youtube.com/watch?v=AignbgEPGbQ",
+          "evidence": "В публичной карточке релиза указаны «дереализация» и yariik28. Для врезки нужна только одна короткая фраза.",
+          "checked_on": "2026-11-25"
+        },
+        {
+          "title": "Контекст мема",
+          "url": "https://brandanalytics.ru/blog/top-memes-q3-2026#",
+          "evidence": "В разборе есть раздел про толпу одинаковых Бартов, выходящих из одной двери.",
+          "checked_on": "2026-11-25"
+        }
+      ]
+    },
+    {
+      "id": "M18",
+      "status": "trial",
+      "text": "6.17 секунд",
+      "sources": [
+        {
+          "title": "Шахматный GIF с таймером",
+          "url": "https://tenor.com/view/magnus-chess-meme-gif-15555477135113188182",
+          "evidence": "В карточке GIF указан кадр с двумя шахматистами и временем 6.17 секунды.",
+          "checked_on": "2026-11-25"
+        },
+        {
+          "title": "Русскоязычный разбор мема",
+          "url": "https://www.youtube.com/watch?v=bAdS2tOUa7c",
+          "evidence": "Видео Мемолоджии с октября 2026. Название подтверждает точную цифру.",
+          "checked_on": "2026-11-25"
+        }
+      ]
+    },
+    {
+      "id": "M19",
+      "status": "candidate",
+      "text": "Мне тут нравится",
+      "sources": [
+        {
+          "title": "Клип из ноябрьской подборки",
+          "url": "https://t.me/memolodjiya/2479",
+          "evidence": "Пост содержит клип и приводит реплику дословно. Запас для следующих сценариев.",
+          "checked_on": "2026-11-25"
+        }
+      ]
+    },
+    {
+      "id": "M20",
+      "status": "candidate",
+      "text": "Стоп, я же не умею читать",
+      "sources": [
+        {
+          "title": "Два примера в подборке",
+          "url": "https://t.me/memolodjiya/2467",
+          "evidence": "В посте есть два клипа и дословная реплика. Запас для следующих сценариев.",
+          "checked_on": "2026-11-25"
+        }
+      ]
+    },
+    {
+      "id": "M21",
+      "status": "trial",
+      "text": "маршрут до альтушки",
+      "sources": [
+        {
+          "title": "Контекст слова «альтушка»",
+          "url": "https://t-j.ru/altushki/",
+          "checked_on": "2026-11-25",
+          "evidence": "Запрос «маршрут до альтушки» предложил пользователь. Ссылка описывает контекст слова."
+        }
+      ]
+    },
+    {
+      "id": "M22",
+      "status": "trial",
+      "family": "musya-eto-ty",
+      "text": "Муся, это ты?",
+      "sources": [
+        {
+          "title": "Картинка с тигром",
+          "url": "https://memepedia.world/wp-content/uploads/2026/03/musja-eto-ty-8.png",
+          "evidence": "Картинка из галереи мема.",
+          "checked_on": "2026-12-06"
+        },
+        {
+          "title": "Контекст и другие картинки",
+          "url": "https://memepedia.world/musya-eto-ty/",
+          "evidence": "Обращение к Мусе ставят под фото других животных.",
+          "checked_on": "2026-12-06"
+        }
+      ]
+    },
+    {
+      "id": "M23",
+      "status": "trial",
+      "family": "things-to-say",
+      "text": "Что говорить при встрече",
+      "sources": [
+        {
+          "title": "Шаблон «Что говорить при встрече»",
+          "url": "https://memepedia.world/chto-govorit-pri-vstreche/",
+          "evidence": "Подборка абсурдных реплик в оформлении серьёзной памятки.",
+          "checked_on": "2026-12-06"
+        }
+      ]
+    },
+    {
+      "id": "M24",
+      "status": "trial",
+      "family": "squirrel-tornado",
+      "text": "Белка в торнадо",
+      "sources": [
+        {
+          "title": "Гифка",
+          "url": "https://i.kym-cdn.com/photos/images/newsfeed/003/315/299/45f.gif",
+          "evidence": "Анимированный шаблон из раздела «Шаблон» в разборе мема.",
+          "checked_on": "2026-12-06"
+        },
+        {
+          "title": "Контекст и примеры",
+          "url": "https://memepedia.world/belka-v-tornado/",
+          "evidence": "Белка машет лапой и улетает. Используется как визуальная реакция.",
+          "checked_on": "2026-12-06"
+        }
+      ]
+    }
+  ]
+}
