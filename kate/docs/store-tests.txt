@@ -1,0 +1,18 @@
+test_live_markdown_links_resolve_locally (test_package_integrity.PackageTests.test_live_markdown_links_resolve_locally) ... ok
+test_meme_catalogs_match_local_files (test_package_integrity.PackageTests.test_meme_catalogs_match_local_files) ... ok
+test_pinned_runs_and_current_archives_match (test_package_integrity.PackageTests.test_pinned_runs_and_current_archives_match) ... ok
+test_transferred_files_match_manifest (test_package_integrity.PackageTests.test_transferred_files_match_manifest) ... ok
+test_auto_mode_cli_does_not_invent_choices_or_approval (test_reel_pipeline_store.WorkflowTests.test_auto_mode_cli_does_not_invent_choices_or_approval) ... ok
+test_brief_edit_requires_acceptance_and_rebuild (test_reel_pipeline_store.WorkflowTests.test_brief_edit_requires_acceptance_and_rebuild) ... ok
+test_choice_change_invalidates_descendants_and_preserves_text (test_reel_pipeline_store.WorkflowTests.test_choice_change_invalidates_descendants_and_preserves_text) ... ok
+test_deleted_artifact_keeps_history_and_is_not_current (test_reel_pipeline_store.WorkflowTests.test_deleted_artifact_keeps_history_and_is_not_current) ... ok
+test_inputs_and_actual_option_required (test_reel_pipeline_store.WorkflowTests.test_inputs_and_actual_option_required) ... ok
+test_local_final_edit_leaves_earlier_stages_current (test_reel_pipeline_store.WorkflowTests.test_local_final_edit_leaves_earlier_stages_current) ... ok
+test_manual_fact_edit_preserved_and_blocks_final (test_reel_pipeline_store.WorkflowTests.test_manual_fact_edit_preserved_and_blocks_final) ... ok
+test_pinned_package_manifest_matches_snapshot (test_reel_pipeline_store.WorkflowTests.test_pinned_package_manifest_matches_snapshot) ... ok
+test_snapshot_and_refusal_to_overwrite_run (test_reel_pipeline_store.WorkflowTests.test_snapshot_and_refusal_to_overwrite_run) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 0.934s
+
+OK

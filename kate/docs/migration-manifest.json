@@ -1,0 +1,1353 @@
+{
+  "date": "2026-12-22",
+  "skill_version": "0.2.4",
+  "source_project": "AI-pipeline",
+  "operation": "copy; source files retained",
+  "files": [
+    {
+      "source": "skills/reel-pipeline/references/explanation.md",
+      "target": "skills/reel-pipeline/references/explanation.md",
+      "sha256": "c49cee9aaae4fce20512d4214e2ddc9146e228d101cd7475df7f149e18d9b576"
+    },
+    {
+      "source": "skills/reel-pipeline/references/facts.md",
+      "target": "skills/reel-pipeline/references/facts.md",
+      "sha256": "e82052da0ee61a847a36fdec14e507a75635e552060ae269c7e0d2da03ffc8e7"
+    },
+    {
+      "source": "skills/reel-pipeline/references/final.md",
+      "target": "skills/reel-pipeline/references/final.md",
+      "sha256": "0a4abf2b599b87b55dbe39757bd4d634f170800c190cbaf97940c40e8e955b4d"
+    },
+    {
+      "source": "skills/reel-pipeline/references/hook-transition.md",
+      "target": "skills/reel-pipeline/references/hook-transition.md",
+      "sha256": "b23199394fe112406572742fc1217c58ce184690e45d35c09e51788a59783c05"
+    },
+    {
+      "source": "skills/reel-pipeline/references/humor.md",
+      "target": "skills/reel-pipeline/references/humor.md",
+      "sha256": "a8d307c21a4364368552745dca24fab1407e83e67e731c87cf69b0c550fdc88a"
+    },
+    {
+      "source": "skills/reel-pipeline/references/memes.md",
+      "target": "skills/reel-pipeline/references/memes.md",
+      "sha256": "62e9d193c453283182734393d3d3f9a884422c5854963a68e0cf773880f9ac79"
+    },
+    {
+      "source": "skills/reel-pipeline/references/patterns.md",
+      "target": "skills/reel-pipeline/references/patterns.md",
+      "sha256": "97116c309d9510f12773a25abe58a2785b32320aab126f3c43d19c9c45fde9d4"
+    },
+    {
+      "source": "skills/reel-pipeline/references/spoken.md",
+      "target": "skills/reel-pipeline/references/spoken.md",
+      "sha256": "b6f485fc33b78677c2f347b834595d31e6ef8f79f5c13a2747ca9c1a3fc9190f"
+    },
+    {
+      "source": "skills/reel-pipeline/references/story.md",
+      "target": "skills/reel-pipeline/references/story.md",
+      "sha256": "81202e7fd621b71ae65f7b0d162b008e29aad7036b11b4fc3e5d4b07d98f30df"
+    },
+    {
+      "source": "skills/reel-pipeline/references/topics.md",
+      "target": "skills/reel-pipeline/references/topics.md",
+      "sha256": "ab15788bbc6d74206e5cdf7377b4aaf233b9a5041c05ea35f8e2324203b31271"
+    },
+    {
+      "source": "skills/reel-pipeline/references/workflow.md",
+      "target": "skills/reel-pipeline/references/workflow.md",
+      "sha256": "a486a416dd8c83f10c5e20658cd9f10d1d07fbfdf0837ca120201e2438ab28c6"
+    },
+    {
+      "source": "skills/reel-pipeline/scripts/run_store.py",
+      "target": "skills/reel-pipeline/scripts/run_store.py",
+      "sha256": "f84d2497e3d95bdd41ca4d536e56f612862666f78fb41fb8e77bb2885b8578ea"
+    },
+    {
+      "source": "skills/reel-pipeline/SKILL.md",
+      "target": "skills/reel-pipeline/SKILL.md",
+      "sha256": "dd6d19c39a28b0a03d29f546cc7befbe975a8fe863740c54a281b09e7e544be2"
+    },
+    {
+      "source": "tests/test_reel_pipeline_store.py",
+      "target": "tests/test_reel_pipeline_store.py",
+      "sha256": "234131916bf7fbdc48f39c5ceb1cec4b5c41f6f755050445340f4cba1f4b8f9c"
+    },
+    {
+      "source": "deliverables/2026-12-07-edgy-reels-review/memes/atomic.jpg",
+      "target": "deliverables/2026-12-07-edgy-reels-review/memes/atomic.jpg",
+      "sha256": "4e7f8921d9c3a973f325b44bf7bb74ba9e9eaa195435a9e85f88da1c0f057292"
+    },
+    {
+      "source": "deliverables/2026-12-07-edgy-reels-review/memes/etag.jpg",
+      "target": "deliverables/2026-12-07-edgy-reels-review/memes/etag.jpg",
+      "sha256": "a69238aa01364eaf0917cbd0ee91cae2b9974b72adcab01112bc7db4b8c76aae"
+    },
+    {
+      "source": "deliverables/2026-12-07-edgy-reels-review/memes/health.jpg",
+      "target": "deliverables/2026-12-07-edgy-reels-review/memes/health.jpg",
+      "sha256": "c225ae3570ff84718f98ce537e5e2317642327f34ca0444372fca7285f63f34d"
+    },
+    {
+      "source": "deliverables/2026-12-07-edgy-reels-review/memes/leak.jpg",
+      "target": "deliverables/2026-12-07-edgy-reels-review/memes/leak.jpg",
+      "sha256": "c6b0bcbe4e6476bb87ad2cf0ab42e4786abc42e7809f5edb466b4edd7db689bd"
+    },
+    {
+      "source": "deliverables/2026-12-07-edgy-reels-review/memes/limit.jpg",
+      "target": "deliverables/2026-12-07-edgy-reels-review/memes/limit.jpg",
+      "sha256": "35f56cbfe525973c31dc4eb7768ceb857125f74294b53b8013a551667b3258f9"
+    },
+    {
+      "source": "deliverables/2026-12-07-edgy-reels-review/memes/retry.jpg",
+      "target": "deliverables/2026-12-07-edgy-reels-review/memes/retry.jpg",
+      "sha256": "144166cc96d23f34e94783a0614f43758c9e161c651f9c6b9a33de16f205c773"
+    },
+    {
+      "source": "deliverables/2026-12-07-edgy-reels-review/scenarios-readable.md",
+      "target": "deliverables/2026-12-07-edgy-reels-review/scenarios-readable.md",
+      "sha256": "7e1087becb31a9898d0dd98e5cbebcac643d6ccf7abe4318775b0879b83749f5"
+    },
+    {
+      "source": "deliverables/2026-12-07-edgy-reels-review/scenarios.md",
+      "target": "deliverables/2026-12-07-edgy-reels-review/scenarios.md",
+      "sha256": "046740b9e436fd8533fced4f0885ada33115adbed1c5801b1688d08a36bea7c4"
+    },
+    {
+      "source": "experiments/edgy-hooks-full-01/validation.json",
+      "target": "experiments/edgy-hooks-full-01/validation.json",
+      "sha256": "2ed2c0392066e18110286bebb0fc7c2d12790866613641baf1943550e6611d86"
+    },
+    {
+      "source": "experiments/edgy-hooks-full-01/feedback-input.md",
+      "target": "experiments/edgy-hooks-full-01/feedback-input.md",
+      "sha256": "04dd7fb863858230ebc7b9eebd18b9404c54dbfb25e36047cbed905e282afdf7"
+    },
+    {
+      "source": "experiments/edgy-new-batch-02/validation.json",
+      "target": "experiments/edgy-new-batch-02/validation.json",
+      "sha256": "8c6c2400990002155a71f29b3f10b5d2f505b743917ea98d56c0de23914d86cc"
+    },
+    {
+      "source": "docs/sources/pipeline-feedback-2026-12-07.md",
+      "target": "docs/sources/pipeline-feedback-2026-12-07.md",
+      "sha256": "bbd681999a56b94aafc3648c311d3c9bd7c63a7eb8f557916ba1a29fa871c4bc"
+    },
+    {
+      "source": "runs/edgy-hooks-full-01-limit/brief.md",
+      "target": "runs/edgy-hooks-full-01-limit/brief.md",
+      "sha256": "8fcc0bf32320ca39da88a5b4f71e4bea3cdc071ceab55e4ebe05739d18e4aeef"
+    },
+    {
+      "source": "runs/edgy-hooks-full-01-limit/editorial-notes.md",
+      "target": "runs/edgy-hooks-full-01-limit/editorial-notes.md",
+      "sha256": "4a76f2c35e5b5034c6abb597861dcd454ea4c0a9d6c8410a967266d36a63ac58"
+    },
+    {
+      "source": "runs/edgy-hooks-full-01-limit/explanation.md",
+      "target": "runs/edgy-hooks-full-01-limit/explanation.md",
+      "sha256": "b2cd1a56884d47b2c3beea8cbad26fd21d8677f2436c9994482c457dfa9cd2c1"
+    },
+    {
+      "source": "runs/edgy-hooks-full-01-limit/facts.md",
+      "target": "runs/edgy-hooks-full-01-limit/facts.md",
+      "sha256": "3588617c8bcfc43f950fc016df71e578b700bd31c6da3690a3b4906b3fcdef57"
+    },
+    {
+      "source": "runs/edgy-hooks-full-01-limit/feedback.md",
+      "target": "runs/edgy-hooks-full-01-limit/feedback.md",
+      "sha256": "04dd7fb863858230ebc7b9eebd18b9404c54dbfb25e36047cbed905e282afdf7"
+    },
+    {
+      "source": "runs/edgy-hooks-full-01-limit/final.md",
+      "target": "runs/edgy-hooks-full-01-limit/final.md",
+      "sha256": "7d0064191985622481e2ccdc2697d2cc609a8f58733f54405c0e845c92113cfd"
+    },
+    {
+      "source": "runs/edgy-hooks-full-01-limit/history/brief/0001.md",
+      "target": "runs/edgy-hooks-full-01-limit/history/brief/0001.md",
+      "sha256": "8fcc0bf32320ca39da88a5b4f71e4bea3cdc071ceab55e4ebe05739d18e4aeef"
+    },
+    {
+      "source": "runs/edgy-hooks-full-01-limit/history/explanation/0001.md",
+      "target": "runs/edgy-hooks-full-01-limit/history/explanation/0001.md",
+      "sha256": "b2cd1a56884d47b2c3beea8cbad26fd21d8677f2436c9994482c457dfa9cd2c1"
+    },
+    {
+      "source": "runs/edgy-hooks-full-01-limit/history/facts/0001.md",
+      "target": "runs/edgy-hooks-full-01-limit/history/facts/0001.md",
+      "sha256": "3588617c8bcfc43f950fc016df71e578b700bd31c6da3690a3b4906b3fcdef57"
+    },
+    {
+      "source": "runs/edgy-hooks-full-01-limit/history/final/0001.md",
+      "target": "runs/edgy-hooks-full-01-limit/history/final/0001.md",
+      "sha256": "7d0064191985622481e2ccdc2697d2cc609a8f58733f54405c0e845c92113cfd"
+    },
+    {
+      "source": "runs/edgy-hooks-full-01-limit/history/humor/0001.md",
+      "target": "runs/edgy-hooks-full-01-limit/history/humor/0001.md",
+      "sha256": "55377621f1b066b8d71e42babf97678d6f585fb8d0023cfae4fb107ebd5ab095"
+    },
+    {
+      "source": "runs/edgy-hooks-full-01-limit/history/plain/0001.md",
+      "target": "runs/edgy-hooks-full-01-limit/history/plain/0001.md",
+      "sha256": "9576753e76371701176ee717ce5b0508a47459a3b4c08a8bdf5417c926fe6e6f"
+    },
+    {
+      "source": "runs/edgy-hooks-full-01-limit/history/story/0001.md",
+      "target": "runs/edgy-hooks-full-01-limit/history/story/0001.md",
+      "sha256": "f758a269a5d55dfe902808ee3dc8064c3c7583cc0664a38dfa444d190de1e8a2"
+    },
+    {
+      "source": "runs/edgy-hooks-full-01-limit/history/topics/0001.md",
+      "target": "runs/edgy-hooks-full-01-limit/history/topics/0001.md",
+      "sha256": "67da20884b57c7af6a65d56b60eba901795b8805c97e98cc8534eee691af86bc"
+    },
+    {
+      "source": "runs/edgy-hooks-full-01-limit/inputs/brief-original.md",
+      "target": "runs/edgy-hooks-full-01-limit/inputs/brief-original.md",
+      "sha256": "8fcc0bf32320ca39da88a5b4f71e4bea3cdc071ceab55e4ebe05739d18e4aeef"
+    },
+    {
+      "source": "runs/edgy-hooks-full-01-limit/inputs/memes/asset-manifest.json",
+      "target": "runs/edgy-hooks-full-01-limit/inputs/memes/asset-manifest.json",
+      "sha256": "beaa96d1621cdfa85f6820863719a6d498bebc7b2510999d605585d2286b672c"
+    },
+    {
+      "source": "runs/edgy-hooks-full-01-limit/inputs/memes/catalog.json",
+      "target": "runs/edgy-hooks-full-01-limit/inputs/memes/catalog.json",
+      "sha256": "6af14bb0c3609fe290d2fe08117269fe86c42b25c75c74096ecd1396a0be0bd3"
+    },
+    {
+      "source": "runs/edgy-hooks-full-01-limit/inputs/memes/M1.jpg",
+      "target": "runs/edgy-hooks-full-01-limit/inputs/memes/M1.jpg",
+      "sha256": "35f56cbfe525973c31dc4eb7768ceb857125f74294b53b8013a551667b3258f9"
+    },
+    {
+      "source": "runs/edgy-hooks-full-01-limit/inputs/skill/references/explanation.md",
+      "target": "runs/edgy-hooks-full-01-limit/inputs/skill/references/explanation.md",
+      "sha256": "c49cee9aaae4fce20512d4214e2ddc9146e228d101cd7475df7f149e18d9b576"
+    },
+    {
+      "source": "runs/edgy-hooks-full-01-limit/inputs/skill/references/facts.md",
+      "target": "runs/edgy-hooks-full-01-limit/inputs/skill/references/facts.md",
+      "sha256": "e82052da0ee61a847a36fdec14e507a75635e552060ae269c7e0d2da03ffc8e7"
+    },
+    {
+      "source": "runs/edgy-hooks-full-01-limit/inputs/skill/references/final.md",
+      "target": "runs/edgy-hooks-full-01-limit/inputs/skill/references/final.md",
+      "sha256": "0a4abf2b599b87b55dbe39757bd4d634f170800c190cbaf97940c40e8e955b4d"
+    },
+    {
+      "source": "runs/edgy-hooks-full-01-limit/inputs/skill/references/hook-transition.md",
+      "target": "runs/edgy-hooks-full-01-limit/inputs/skill/references/hook-transition.md",
+      "sha256": "b23199394fe112406572742fc1217c58ce184690e45d35c09e51788a59783c05"
+    },
+    {
+      "source": "runs/edgy-hooks-full-01-limit/inputs/skill/references/humor.md",
+      "target": "runs/edgy-hooks-full-01-limit/inputs/skill/references/humor.md",
+      "sha256": "a8d307c21a4364368552745dca24fab1407e83e67e731c87cf69b0c550fdc88a"
+    },
+    {
+      "source": "runs/edgy-hooks-full-01-limit/inputs/skill/references/memes.md",
+      "target": "runs/edgy-hooks-full-01-limit/inputs/skill/references/memes.md",
+      "sha256": "62e9d193c453283182734393d3d3f9a884422c5854963a68e0cf773880f9ac79"
+    },
+    {
+      "source": "runs/edgy-hooks-full-01-limit/inputs/skill/references/patterns.md",
+      "target": "runs/edgy-hooks-full-01-limit/inputs/skill/references/patterns.md",
+      "sha256": "97116c309d9510f12773a25abe58a2785b32320aab126f3c43d19c9c45fde9d4"
+    },
+    {
+      "source": "runs/edgy-hooks-full-01-limit/inputs/skill/references/spoken.md",
+      "target": "runs/edgy-hooks-full-01-limit/inputs/skill/references/spoken.md",
+      "sha256": "b6f485fc33b78677c2f347b834595d31e6ef8f79f5c13a2747ca9c1a3fc9190f"
+    },
+    {
+      "source": "runs/edgy-hooks-full-01-limit/inputs/skill/references/story.md",
+      "target": "runs/edgy-hooks-full-01-limit/inputs/skill/references/story.md",
+      "sha256": "81202e7fd621b71ae65f7b0d162b008e29aad7036b11b4fc3e5d4b07d98f30df"
+    },
+    {
+      "source": "runs/edgy-hooks-full-01-limit/inputs/skill/references/topics.md",
+      "target": "runs/edgy-hooks-full-01-limit/inputs/skill/references/topics.md",
+      "sha256": "ab15788bbc6d74206e5cdf7377b4aaf233b9a5041c05ea35f8e2324203b31271"
+    },
+    {
+      "source": "runs/edgy-hooks-full-01-limit/inputs/skill/references/workflow.md",
+      "target": "runs/edgy-hooks-full-01-limit/inputs/skill/references/workflow.md",
+      "sha256": "a486a416dd8c83f10c5e20658cd9f10d1d07fbfdf0837ca120201e2438ab28c6"
+    },
+    {
+      "source": "runs/edgy-hooks-full-01-limit/inputs/skill/scripts/run_store.py",
+      "target": "runs/edgy-hooks-full-01-limit/inputs/skill/scripts/run_store.py",
+      "sha256": "f84d2497e3d95bdd41ca4d536e56f612862666f78fb41fb8e77bb2885b8578ea"
+    },
+    {
+      "source": "runs/edgy-hooks-full-01-limit/inputs/skill/SKILL.md",
+      "target": "runs/edgy-hooks-full-01-limit/inputs/skill/SKILL.md",
+      "sha256": "dd6d19c39a28b0a03d29f546cc7befbe975a8fe863740c54a281b09e7e544be2"
+    },
+    {
+      "source": "runs/edgy-hooks-full-01-limit/inputs/skill-manifest.json",
+      "target": "runs/edgy-hooks-full-01-limit/inputs/skill-manifest.json",
+      "sha256": "3b5b431fbbde55a385394018e35c70e5d878870063e992c5166f8442ae82e449"
+    },
+    {
+      "source": "runs/edgy-hooks-full-01-limit/inputs/story-before-images-manifest.json",
+      "target": "runs/edgy-hooks-full-01-limit/inputs/story-before-images-manifest.json",
+      "sha256": "beb811b13d6bc875f19e7417f1537aab9967d4002bca62fa956eaa2173ae0708"
+    },
+    {
+      "source": "runs/edgy-hooks-full-01-limit/inputs/story-before-images.md",
+      "target": "runs/edgy-hooks-full-01-limit/inputs/story-before-images.md",
+      "sha256": "abec6c1ff2e5bef9208703979ce3720fc7fd0d4c7d763e3bb7eed7276308ca32"
+    },
+    {
+      "source": "runs/edgy-hooks-full-01-limit/montage.md",
+      "target": "runs/edgy-hooks-full-01-limit/montage.md",
+      "sha256": "60f465ba764325fc0983ed2343335e5b92d745131dac997d40c627cc61e4031a"
+    },
+    {
+      "source": "runs/edgy-hooks-full-01-limit/script-humor.md",
+      "target": "runs/edgy-hooks-full-01-limit/script-humor.md",
+      "sha256": "55377621f1b066b8d71e42babf97678d6f585fb8d0023cfae4fb107ebd5ab095"
+    },
+    {
+      "source": "runs/edgy-hooks-full-01-limit/script-plain.md",
+      "target": "runs/edgy-hooks-full-01-limit/script-plain.md",
+      "sha256": "9576753e76371701176ee717ce5b0508a47459a3b4c08a8bdf5417c926fe6e6f"
+    },
+    {
+      "source": "runs/edgy-hooks-full-01-limit/speech.txt",
+      "target": "runs/edgy-hooks-full-01-limit/speech.txt",
+      "sha256": "bb6762ba3dff32125396c7394b29cf7dd669259e6d991c9abeb9e3909c9ed70a"
+    },
+    {
+      "source": "runs/edgy-hooks-full-01-limit/state.json",
+      "target": "runs/edgy-hooks-full-01-limit/state.json",
+      "sha256": "44d145bbf562c3523fb1aa2a954fd593bcf83409984644e77015b1a62e45eaec"
+    },
+    {
+      "source": "runs/edgy-hooks-full-01-limit/story-options.md",
+      "target": "runs/edgy-hooks-full-01-limit/story-options.md",
+      "sha256": "f758a269a5d55dfe902808ee3dc8064c3c7583cc0664a38dfa444d190de1e8a2"
+    },
+    {
+      "source": "runs/edgy-hooks-full-01-limit/topics.md",
+      "target": "runs/edgy-hooks-full-01-limit/topics.md",
+      "sha256": "67da20884b57c7af6a65d56b60eba901795b8805c97e98cc8534eee691af86bc"
+    },
+    {
+      "source": "runs/edgy-hooks-full-01-health/brief.md",
+      "target": "runs/edgy-hooks-full-01-health/brief.md",
+      "sha256": "07e46beb2809b4de94633d9e8649dd5d9dc0687c4a25216f0369f9c6c4a2e365"
+    },
+    {
+      "source": "runs/edgy-hooks-full-01-health/editorial-notes.md",
+      "target": "runs/edgy-hooks-full-01-health/editorial-notes.md",
+      "sha256": "7c8be433f4e86b19292b461430476dd65399a947a5f51af3f7a87bb5eb64767f"
+    },
+    {
+      "source": "runs/edgy-hooks-full-01-health/explanation.md",
+      "target": "runs/edgy-hooks-full-01-health/explanation.md",
+      "sha256": "7d5df8d81b87e1334342a7e8144c60caad6a733451d2352394ff1e29b5ec993d"
+    },
+    {
+      "source": "runs/edgy-hooks-full-01-health/facts.md",
+      "target": "runs/edgy-hooks-full-01-health/facts.md",
+      "sha256": "c0d72c5383bea822448303ed06f71c188e276ed50208832bc29b49d989ba5919"
+    },
+    {
+      "source": "runs/edgy-hooks-full-01-health/feedback.md",
+      "target": "runs/edgy-hooks-full-01-health/feedback.md",
+      "sha256": "04dd7fb863858230ebc7b9eebd18b9404c54dbfb25e36047cbed905e282afdf7"
+    },
+    {
+      "source": "runs/edgy-hooks-full-01-health/final.md",
+      "target": "runs/edgy-hooks-full-01-health/final.md",
+      "sha256": "fb6119b172d835fde644ff38adb7d649b4d7413eb173b8e6bb7d5eac2873d7dc"
+    },
+    {
+      "source": "runs/edgy-hooks-full-01-health/history/brief/0001.md",
+      "target": "runs/edgy-hooks-full-01-health/history/brief/0001.md",
+      "sha256": "07e46beb2809b4de94633d9e8649dd5d9dc0687c4a25216f0369f9c6c4a2e365"
+    },
+    {
+      "source": "runs/edgy-hooks-full-01-health/history/explanation/0001.md",
+      "target": "runs/edgy-hooks-full-01-health/history/explanation/0001.md",
+      "sha256": "7d5df8d81b87e1334342a7e8144c60caad6a733451d2352394ff1e29b5ec993d"
+    },
+    {
+      "source": "runs/edgy-hooks-full-01-health/history/facts/0001.md",
+      "target": "runs/edgy-hooks-full-01-health/history/facts/0001.md",
+      "sha256": "c0d72c5383bea822448303ed06f71c188e276ed50208832bc29b49d989ba5919"
+    },
+    {
+      "source": "runs/edgy-hooks-full-01-health/history/final/0001.md",
+      "target": "runs/edgy-hooks-full-01-health/history/final/0001.md",
+      "sha256": "fb6119b172d835fde644ff38adb7d649b4d7413eb173b8e6bb7d5eac2873d7dc"
+    },
+    {
+      "source": "runs/edgy-hooks-full-01-health/history/humor/0001.md",
+      "target": "runs/edgy-hooks-full-01-health/history/humor/0001.md",
+      "sha256": "5536a4f9f2935805d9c3fcea74c383f59833b458f24a68f86cf2ebc9bc43b98f"
+    },
+    {
+      "source": "runs/edgy-hooks-full-01-health/history/plain/0001.md",
+      "target": "runs/edgy-hooks-full-01-health/history/plain/0001.md",
+      "sha256": "8699d6f628024c42174bf424eb04444cb106420e54d1ce0e3397c8aa87e9feab"
+    },
+    {
+      "source": "runs/edgy-hooks-full-01-health/history/story/0001.md",
+      "target": "runs/edgy-hooks-full-01-health/history/story/0001.md",
+      "sha256": "10b315ca88015e902cc1fa027199a498b52f11288f60875c155ad9fae766ce08"
+    },
+    {
+      "source": "runs/edgy-hooks-full-01-health/history/topics/0001.md",
+      "target": "runs/edgy-hooks-full-01-health/history/topics/0001.md",
+      "sha256": "93233c42c8dbd0f94f843b919c3a351da4be3633036ce7ce03734bf352cc3b84"
+    },
+    {
+      "source": "runs/edgy-hooks-full-01-health/inputs/brief-original.md",
+      "target": "runs/edgy-hooks-full-01-health/inputs/brief-original.md",
+      "sha256": "07e46beb2809b4de94633d9e8649dd5d9dc0687c4a25216f0369f9c6c4a2e365"
+    },
+    {
+      "source": "runs/edgy-hooks-full-01-health/inputs/memes/asset-manifest.json",
+      "target": "runs/edgy-hooks-full-01-health/inputs/memes/asset-manifest.json",
+      "sha256": "b5422fc24fddb091673a58cacab8635a0850f8f4cb144a63ad07b3943bfcee66"
+    },
+    {
+      "source": "runs/edgy-hooks-full-01-health/inputs/memes/catalog.json",
+      "target": "runs/edgy-hooks-full-01-health/inputs/memes/catalog.json",
+      "sha256": "57585acb3510763607c332796781c9077970c2f762b1f8de7eb35dd319c99aa9"
+    },
+    {
+      "source": "runs/edgy-hooks-full-01-health/inputs/memes/M1.jpg",
+      "target": "runs/edgy-hooks-full-01-health/inputs/memes/M1.jpg",
+      "sha256": "c225ae3570ff84718f98ce537e5e2317642327f34ca0444372fca7285f63f34d"
+    },
+    {
+      "source": "runs/edgy-hooks-full-01-health/inputs/skill/references/explanation.md",
+      "target": "runs/edgy-hooks-full-01-health/inputs/skill/references/explanation.md",
+      "sha256": "c49cee9aaae4fce20512d4214e2ddc9146e228d101cd7475df7f149e18d9b576"
+    },
+    {
+      "source": "runs/edgy-hooks-full-01-health/inputs/skill/references/facts.md",
+      "target": "runs/edgy-hooks-full-01-health/inputs/skill/references/facts.md",
+      "sha256": "e82052da0ee61a847a36fdec14e507a75635e552060ae269c7e0d2da03ffc8e7"
+    },
+    {
+      "source": "runs/edgy-hooks-full-01-health/inputs/skill/references/final.md",
+      "target": "runs/edgy-hooks-full-01-health/inputs/skill/references/final.md",
+      "sha256": "0a4abf2b599b87b55dbe39757bd4d634f170800c190cbaf97940c40e8e955b4d"
+    },
+    {
+      "source": "runs/edgy-hooks-full-01-health/inputs/skill/references/hook-transition.md",
+      "target": "runs/edgy-hooks-full-01-health/inputs/skill/references/hook-transition.md",
+      "sha256": "b23199394fe112406572742fc1217c58ce184690e45d35c09e51788a59783c05"
+    },
+    {
+      "source": "runs/edgy-hooks-full-01-health/inputs/skill/references/humor.md",
+      "target": "runs/edgy-hooks-full-01-health/inputs/skill/references/humor.md",
+      "sha256": "a8d307c21a4364368552745dca24fab1407e83e67e731c87cf69b0c550fdc88a"
+    },
+    {
+      "source": "runs/edgy-hooks-full-01-health/inputs/skill/references/memes.md",
+      "target": "runs/edgy-hooks-full-01-health/inputs/skill/references/memes.md",
+      "sha256": "62e9d193c453283182734393d3d3f9a884422c5854963a68e0cf773880f9ac79"
+    },
+    {
+      "source": "runs/edgy-hooks-full-01-health/inputs/skill/references/patterns.md",
+      "target": "runs/edgy-hooks-full-01-health/inputs/skill/references/patterns.md",
+      "sha256": "97116c309d9510f12773a25abe58a2785b32320aab126f3c43d19c9c45fde9d4"
+    },
+    {
+      "source": "runs/edgy-hooks-full-01-health/inputs/skill/references/spoken.md",
+      "target": "runs/edgy-hooks-full-01-health/inputs/skill/references/spoken.md",
+      "sha256": "b6f485fc33b78677c2f347b834595d31e6ef8f79f5c13a2747ca9c1a3fc9190f"
+    },
+    {
+      "source": "runs/edgy-hooks-full-01-health/inputs/skill/references/story.md",
+      "target": "runs/edgy-hooks-full-01-health/inputs/skill/references/story.md",
+      "sha256": "81202e7fd621b71ae65f7b0d162b008e29aad7036b11b4fc3e5d4b07d98f30df"
+    },
+    {
+      "source": "runs/edgy-hooks-full-01-health/inputs/skill/references/topics.md",
+      "target": "runs/edgy-hooks-full-01-health/inputs/skill/references/topics.md",
+      "sha256": "ab15788bbc6d74206e5cdf7377b4aaf233b9a5041c05ea35f8e2324203b31271"
+    },
+    {
+      "source": "runs/edgy-hooks-full-01-health/inputs/skill/references/workflow.md",
+      "target": "runs/edgy-hooks-full-01-health/inputs/skill/references/workflow.md",
+      "sha256": "a486a416dd8c83f10c5e20658cd9f10d1d07fbfdf0837ca120201e2438ab28c6"
+    },
+    {
+      "source": "runs/edgy-hooks-full-01-health/inputs/skill/scripts/run_store.py",
+      "target": "runs/edgy-hooks-full-01-health/inputs/skill/scripts/run_store.py",
+      "sha256": "f84d2497e3d95bdd41ca4d536e56f612862666f78fb41fb8e77bb2885b8578ea"
+    },
+    {
+      "source": "runs/edgy-hooks-full-01-health/inputs/skill/SKILL.md",
+      "target": "runs/edgy-hooks-full-01-health/inputs/skill/SKILL.md",
+      "sha256": "dd6d19c39a28b0a03d29f546cc7befbe975a8fe863740c54a281b09e7e544be2"
+    },
+    {
+      "source": "runs/edgy-hooks-full-01-health/inputs/skill-manifest.json",
+      "target": "runs/edgy-hooks-full-01-health/inputs/skill-manifest.json",
+      "sha256": "3b5b431fbbde55a385394018e35c70e5d878870063e992c5166f8442ae82e449"
+    },
+    {
+      "source": "runs/edgy-hooks-full-01-health/inputs/story-before-images-manifest.json",
+      "target": "runs/edgy-hooks-full-01-health/inputs/story-before-images-manifest.json",
+      "sha256": "da0ddcd7e4fe8e841972dd72344055931cf32029ca9f0c70b03e4c8eb8688826"
+    },
+    {
+      "source": "runs/edgy-hooks-full-01-health/inputs/story-before-images.md",
+      "target": "runs/edgy-hooks-full-01-health/inputs/story-before-images.md",
+      "sha256": "e336e7368142827eb8f1bef281754d8a502d312621d10a185c3de01cb87448fa"
+    },
+    {
+      "source": "runs/edgy-hooks-full-01-health/montage.md",
+      "target": "runs/edgy-hooks-full-01-health/montage.md",
+      "sha256": "d4b7eb41f151ae7791827be527c5765e2d719b1916198c50f2a4531fa67454fd"
+    },
+    {
+      "source": "runs/edgy-hooks-full-01-health/script-humor.md",
+      "target": "runs/edgy-hooks-full-01-health/script-humor.md",
+      "sha256": "5536a4f9f2935805d9c3fcea74c383f59833b458f24a68f86cf2ebc9bc43b98f"
+    },
+    {
+      "source": "runs/edgy-hooks-full-01-health/script-plain.md",
+      "target": "runs/edgy-hooks-full-01-health/script-plain.md",
+      "sha256": "8699d6f628024c42174bf424eb04444cb106420e54d1ce0e3397c8aa87e9feab"
+    },
+    {
+      "source": "runs/edgy-hooks-full-01-health/speech.txt",
+      "target": "runs/edgy-hooks-full-01-health/speech.txt",
+      "sha256": "35d488235195742ac060aeb39c04fb802b6f094f6bb9ed10c58421f2fc8b53ae"
+    },
+    {
+      "source": "runs/edgy-hooks-full-01-health/state.json",
+      "target": "runs/edgy-hooks-full-01-health/state.json",
+      "sha256": "d469293628c8f43e1c859fc50fdb22b6a0acb2a1c51dd09abf3f4c51e06f4542"
+    },
+    {
+      "source": "runs/edgy-hooks-full-01-health/story-options.md",
+      "target": "runs/edgy-hooks-full-01-health/story-options.md",
+      "sha256": "10b315ca88015e902cc1fa027199a498b52f11288f60875c155ad9fae766ce08"
+    },
+    {
+      "source": "runs/edgy-hooks-full-01-health/topics.md",
+      "target": "runs/edgy-hooks-full-01-health/topics.md",
+      "sha256": "93233c42c8dbd0f94f843b919c3a351da4be3633036ce7ce03734bf352cc3b84"
+    },
+    {
+      "source": "runs/edgy-hooks-full-01-retry/brief.md",
+      "target": "runs/edgy-hooks-full-01-retry/brief.md",
+      "sha256": "ce735163390ccefbd6421727a9c45decee6ab9d101cf8f97fff184f88fb7eb7f"
+    },
+    {
+      "source": "runs/edgy-hooks-full-01-retry/editorial-notes.md",
+      "target": "runs/edgy-hooks-full-01-retry/editorial-notes.md",
+      "sha256": "7e431d25a9dc4dc12cb5c8415abca694c0390d10a6dd85b9bb70890616677302"
+    },
+    {
+      "source": "runs/edgy-hooks-full-01-retry/explanation.md",
+      "target": "runs/edgy-hooks-full-01-retry/explanation.md",
+      "sha256": "ca1d6be76d576c3aae7cdd3d69640f9687a6fb755a49d49ff99f78ed26b2d8ef"
+    },
+    {
+      "source": "runs/edgy-hooks-full-01-retry/facts.md",
+      "target": "runs/edgy-hooks-full-01-retry/facts.md",
+      "sha256": "4d4790a32810d8e5403043b502596ecf78e7c4d9b3f23929f22b4951be892c4f"
+    },
+    {
+      "source": "runs/edgy-hooks-full-01-retry/feedback.md",
+      "target": "runs/edgy-hooks-full-01-retry/feedback.md",
+      "sha256": "04dd7fb863858230ebc7b9eebd18b9404c54dbfb25e36047cbed905e282afdf7"
+    },
+    {
+      "source": "runs/edgy-hooks-full-01-retry/final.md",
+      "target": "runs/edgy-hooks-full-01-retry/final.md",
+      "sha256": "77ca61993ebb7d36c25ec2f10a45238794baf246ca669e9e837a176bf231e53d"
+    },
+    {
+      "source": "runs/edgy-hooks-full-01-retry/history/brief/0001.md",
+      "target": "runs/edgy-hooks-full-01-retry/history/brief/0001.md",
+      "sha256": "ce735163390ccefbd6421727a9c45decee6ab9d101cf8f97fff184f88fb7eb7f"
+    },
+    {
+      "source": "runs/edgy-hooks-full-01-retry/history/explanation/0001.md",
+      "target": "runs/edgy-hooks-full-01-retry/history/explanation/0001.md",
+      "sha256": "ca1d6be76d576c3aae7cdd3d69640f9687a6fb755a49d49ff99f78ed26b2d8ef"
+    },
+    {
+      "source": "runs/edgy-hooks-full-01-retry/history/facts/0001.md",
+      "target": "runs/edgy-hooks-full-01-retry/history/facts/0001.md",
+      "sha256": "4d4790a32810d8e5403043b502596ecf78e7c4d9b3f23929f22b4951be892c4f"
+    },
+    {
+      "source": "runs/edgy-hooks-full-01-retry/history/final/0001.md",
+      "target": "runs/edgy-hooks-full-01-retry/history/final/0001.md",
+      "sha256": "77ca61993ebb7d36c25ec2f10a45238794baf246ca669e9e837a176bf231e53d"
+    },
+    {
+      "source": "runs/edgy-hooks-full-01-retry/history/humor/0001.md",
+      "target": "runs/edgy-hooks-full-01-retry/history/humor/0001.md",
+      "sha256": "9938264a0c42e753d1741c607fe601dadbfbb816fd8f8ac6abf373f5f6105dc2"
+    },
+    {
+      "source": "runs/edgy-hooks-full-01-retry/history/plain/0001.md",
+      "target": "runs/edgy-hooks-full-01-retry/history/plain/0001.md",
+      "sha256": "73542ec120b9666b8694e4ef64296059dc9f8bc3bad610001d1937559b6ae165"
+    },
+    {
+      "source": "runs/edgy-hooks-full-01-retry/history/story/0001.md",
+      "target": "runs/edgy-hooks-full-01-retry/history/story/0001.md",
+      "sha256": "9bc11fc6d6731d246ed555e8f4c0cdffd45b2cff60f88f83dee2216e9c05b26c"
+    },
+    {
+      "source": "runs/edgy-hooks-full-01-retry/history/topics/0001.md",
+      "target": "runs/edgy-hooks-full-01-retry/history/topics/0001.md",
+      "sha256": "d13b90d498514c2412fb71c03649f57bbaf1d7493c692f3c4882559b249f9e4e"
+    },
+    {
+      "source": "runs/edgy-hooks-full-01-retry/inputs/brief-original.md",
+      "target": "runs/edgy-hooks-full-01-retry/inputs/brief-original.md",
+      "sha256": "ce735163390ccefbd6421727a9c45decee6ab9d101cf8f97fff184f88fb7eb7f"
+    },
+    {
+      "source": "runs/edgy-hooks-full-01-retry/inputs/memes/asset-manifest.json",
+      "target": "runs/edgy-hooks-full-01-retry/inputs/memes/asset-manifest.json",
+      "sha256": "cc97f0c53b67c0bdca4e806e2dbb1c194ee6ad7ec4e4a9a3ed8ba4cc9e40aad3"
+    },
+    {
+      "source": "runs/edgy-hooks-full-01-retry/inputs/memes/catalog.json",
+      "target": "runs/edgy-hooks-full-01-retry/inputs/memes/catalog.json",
+      "sha256": "d9d081f35b21a75d2226cc1edaa2bae7b4e0880218a35142451c25566e087e44"
+    },
+    {
+      "source": "runs/edgy-hooks-full-01-retry/inputs/memes/M1.jpg",
+      "target": "runs/edgy-hooks-full-01-retry/inputs/memes/M1.jpg",
+      "sha256": "144166cc96d23f34e94783a0614f43758c9e161c651f9c6b9a33de16f205c773"
+    },
+    {
+      "source": "runs/edgy-hooks-full-01-retry/inputs/skill/references/explanation.md",
+      "target": "runs/edgy-hooks-full-01-retry/inputs/skill/references/explanation.md",
+      "sha256": "c49cee9aaae4fce20512d4214e2ddc9146e228d101cd7475df7f149e18d9b576"
+    },
+    {
+      "source": "runs/edgy-hooks-full-01-retry/inputs/skill/references/facts.md",
+      "target": "runs/edgy-hooks-full-01-retry/inputs/skill/references/facts.md",
+      "sha256": "e82052da0ee61a847a36fdec14e507a75635e552060ae269c7e0d2da03ffc8e7"
+    },
+    {
+      "source": "runs/edgy-hooks-full-01-retry/inputs/skill/references/final.md",
+      "target": "runs/edgy-hooks-full-01-retry/inputs/skill/references/final.md",
+      "sha256": "0a4abf2b599b87b55dbe39757bd4d634f170800c190cbaf97940c40e8e955b4d"
+    },
+    {
+      "source": "runs/edgy-hooks-full-01-retry/inputs/skill/references/hook-transition.md",
+      "target": "runs/edgy-hooks-full-01-retry/inputs/skill/references/hook-transition.md",
+      "sha256": "b23199394fe112406572742fc1217c58ce184690e45d35c09e51788a59783c05"
+    },
+    {
+      "source": "runs/edgy-hooks-full-01-retry/inputs/skill/references/humor.md",
+      "target": "runs/edgy-hooks-full-01-retry/inputs/skill/references/humor.md",
+      "sha256": "a8d307c21a4364368552745dca24fab1407e83e67e731c87cf69b0c550fdc88a"
+    },
+    {
+      "source": "runs/edgy-hooks-full-01-retry/inputs/skill/references/memes.md",
+      "target": "runs/edgy-hooks-full-01-retry/inputs/skill/references/memes.md",
+      "sha256": "62e9d193c453283182734393d3d3f9a884422c5854963a68e0cf773880f9ac79"
+    },
+    {
+      "source": "runs/edgy-hooks-full-01-retry/inputs/skill/references/patterns.md",
+      "target": "runs/edgy-hooks-full-01-retry/inputs/skill/references/patterns.md",
+      "sha256": "97116c309d9510f12773a25abe58a2785b32320aab126f3c43d19c9c45fde9d4"
+    },
+    {
+      "source": "runs/edgy-hooks-full-01-retry/inputs/skill/references/spoken.md",
+      "target": "runs/edgy-hooks-full-01-retry/inputs/skill/references/spoken.md",
+      "sha256": "b6f485fc33b78677c2f347b834595d31e6ef8f79f5c13a2747ca9c1a3fc9190f"
+    },
+    {
+      "source": "runs/edgy-hooks-full-01-retry/inputs/skill/references/story.md",
+      "target": "runs/edgy-hooks-full-01-retry/inputs/skill/references/story.md",
+      "sha256": "81202e7fd621b71ae65f7b0d162b008e29aad7036b11b4fc3e5d4b07d98f30df"
+    },
+    {
+      "source": "runs/edgy-hooks-full-01-retry/inputs/skill/references/topics.md",
+      "target": "runs/edgy-hooks-full-01-retry/inputs/skill/references/topics.md",
+      "sha256": "ab15788bbc6d74206e5cdf7377b4aaf233b9a5041c05ea35f8e2324203b31271"
+    },
+    {
+      "source": "runs/edgy-hooks-full-01-retry/inputs/skill/references/workflow.md",
+      "target": "runs/edgy-hooks-full-01-retry/inputs/skill/references/workflow.md",
+      "sha256": "a486a416dd8c83f10c5e20658cd9f10d1d07fbfdf0837ca120201e2438ab28c6"
+    },
+    {
+      "source": "runs/edgy-hooks-full-01-retry/inputs/skill/scripts/run_store.py",
+      "target": "runs/edgy-hooks-full-01-retry/inputs/skill/scripts/run_store.py",
+      "sha256": "f84d2497e3d95bdd41ca4d536e56f612862666f78fb41fb8e77bb2885b8578ea"
+    },
+    {
+      "source": "runs/edgy-hooks-full-01-retry/inputs/skill/SKILL.md",
+      "target": "runs/edgy-hooks-full-01-retry/inputs/skill/SKILL.md",
+      "sha256": "dd6d19c39a28b0a03d29f546cc7befbe975a8fe863740c54a281b09e7e544be2"
+    },
+    {
+      "source": "runs/edgy-hooks-full-01-retry/inputs/skill-manifest.json",
+      "target": "runs/edgy-hooks-full-01-retry/inputs/skill-manifest.json",
+      "sha256": "3b5b431fbbde55a385394018e35c70e5d878870063e992c5166f8442ae82e449"
+    },
+    {
+      "source": "runs/edgy-hooks-full-01-retry/inputs/story-before-images-manifest.json",
+      "target": "runs/edgy-hooks-full-01-retry/inputs/story-before-images-manifest.json",
+      "sha256": "dcc92aeeead26e98d3125f4880e07f697506fed481d4c51abbb58e57ade904cc"
+    },
+    {
+      "source": "runs/edgy-hooks-full-01-retry/inputs/story-before-images.md",
+      "target": "runs/edgy-hooks-full-01-retry/inputs/story-before-images.md",
+      "sha256": "4301fa842f5feda318882c9199c3bd255504332840ec4c1fb445ed6f16eda21e"
+    },
+    {
+      "source": "runs/edgy-hooks-full-01-retry/montage.md",
+      "target": "runs/edgy-hooks-full-01-retry/montage.md",
+      "sha256": "bf7ddd14ebfa04f8b23ccd41cdd48bb9cb62e43a302a23d1849665d384e40d37"
+    },
+    {
+      "source": "runs/edgy-hooks-full-01-retry/script-humor.md",
+      "target": "runs/edgy-hooks-full-01-retry/script-humor.md",
+      "sha256": "9938264a0c42e753d1741c607fe601dadbfbb816fd8f8ac6abf373f5f6105dc2"
+    },
+    {
+      "source": "runs/edgy-hooks-full-01-retry/script-plain.md",
+      "target": "runs/edgy-hooks-full-01-retry/script-plain.md",
+      "sha256": "73542ec120b9666b8694e4ef64296059dc9f8bc3bad610001d1937559b6ae165"
+    },
+    {
+      "source": "runs/edgy-hooks-full-01-retry/speech.txt",
+      "target": "runs/edgy-hooks-full-01-retry/speech.txt",
+      "sha256": "e5fdce5905725585e5206fc8c98d87185e75dd7260c74181c74c209115109795"
+    },
+    {
+      "source": "runs/edgy-hooks-full-01-retry/state.json",
+      "target": "runs/edgy-hooks-full-01-retry/state.json",
+      "sha256": "fed7167363d132bb55b2877bf9f817154e195d06b9ab39afde7a87991541f39b"
+    },
+    {
+      "source": "runs/edgy-hooks-full-01-retry/story-options.md",
+      "target": "runs/edgy-hooks-full-01-retry/story-options.md",
+      "sha256": "9bc11fc6d6731d246ed555e8f4c0cdffd45b2cff60f88f83dee2216e9c05b26c"
+    },
+    {
+      "source": "runs/edgy-hooks-full-01-retry/topics.md",
+      "target": "runs/edgy-hooks-full-01-retry/topics.md",
+      "sha256": "d13b90d498514c2412fb71c03649f57bbaf1d7493c692f3c4882559b249f9e4e"
+    },
+    {
+      "source": "runs/edgy-new-batch-02-etag/brief.md",
+      "target": "runs/edgy-new-batch-02-etag/brief.md",
+      "sha256": "ce2451e63c858646c0fd493be3a12c24560f576504598bc23a77ae277b1e3dd3"
+    },
+    {
+      "source": "runs/edgy-new-batch-02-etag/editorial-notes.md",
+      "target": "runs/edgy-new-batch-02-etag/editorial-notes.md",
+      "sha256": "07ac0d4c6d7ba8b019fa9444158c5dea500d3588428caa1339a91c953be3bfcb"
+    },
+    {
+      "source": "runs/edgy-new-batch-02-etag/explanation.md",
+      "target": "runs/edgy-new-batch-02-etag/explanation.md",
+      "sha256": "d239c5152a4cda4380b41e886f287678ec67a8bbbf9b9ebaba8f86e94457a45d"
+    },
+    {
+      "source": "runs/edgy-new-batch-02-etag/facts.md",
+      "target": "runs/edgy-new-batch-02-etag/facts.md",
+      "sha256": "d734f3d024d20978d052248a1af80563a71419e6c979cf6808d130624349e71a"
+    },
+    {
+      "source": "runs/edgy-new-batch-02-etag/final.md",
+      "target": "runs/edgy-new-batch-02-etag/final.md",
+      "sha256": "543b22082fbd35d88b3696a000a9c4ede2ee48d4ebf625ba1afaf0856db08448"
+    },
+    {
+      "source": "runs/edgy-new-batch-02-etag/history/brief/0001.md",
+      "target": "runs/edgy-new-batch-02-etag/history/brief/0001.md",
+      "sha256": "ce2451e63c858646c0fd493be3a12c24560f576504598bc23a77ae277b1e3dd3"
+    },
+    {
+      "source": "runs/edgy-new-batch-02-etag/history/explanation/0001.md",
+      "target": "runs/edgy-new-batch-02-etag/history/explanation/0001.md",
+      "sha256": "d239c5152a4cda4380b41e886f287678ec67a8bbbf9b9ebaba8f86e94457a45d"
+    },
+    {
+      "source": "runs/edgy-new-batch-02-etag/history/facts/0001.md",
+      "target": "runs/edgy-new-batch-02-etag/history/facts/0001.md",
+      "sha256": "d734f3d024d20978d052248a1af80563a71419e6c979cf6808d130624349e71a"
+    },
+    {
+      "source": "runs/edgy-new-batch-02-etag/history/final/0001.md",
+      "target": "runs/edgy-new-batch-02-etag/history/final/0001.md",
+      "sha256": "543b22082fbd35d88b3696a000a9c4ede2ee48d4ebf625ba1afaf0856db08448"
+    },
+    {
+      "source": "runs/edgy-new-batch-02-etag/history/humor/0001.md",
+      "target": "runs/edgy-new-batch-02-etag/history/humor/0001.md",
+      "sha256": "c5765893927e5df787a998c48fe995036c142e891ecaab798e35e7bc3f253963"
+    },
+    {
+      "source": "runs/edgy-new-batch-02-etag/history/plain/0001.md",
+      "target": "runs/edgy-new-batch-02-etag/history/plain/0001.md",
+      "sha256": "706794f27082cc1bd4f866e1ebbe718861caa0aba93a95476a4535b41079851a"
+    },
+    {
+      "source": "runs/edgy-new-batch-02-etag/history/story/0001.md",
+      "target": "runs/edgy-new-batch-02-etag/history/story/0001.md",
+      "sha256": "c0db1627c7d945bec22e6efc92554cb6ef60b5e7eeae9766ec9cae61105ad04b"
+    },
+    {
+      "source": "runs/edgy-new-batch-02-etag/history/topics/0001.md",
+      "target": "runs/edgy-new-batch-02-etag/history/topics/0001.md",
+      "sha256": "f8ad7509274508d159b938304a1d51e08a478af191a528d60e8801540f4708dc"
+    },
+    {
+      "source": "runs/edgy-new-batch-02-etag/inputs/brief-original.md",
+      "target": "runs/edgy-new-batch-02-etag/inputs/brief-original.md",
+      "sha256": "ce2451e63c858646c0fd493be3a12c24560f576504598bc23a77ae277b1e3dd3"
+    },
+    {
+      "source": "runs/edgy-new-batch-02-etag/inputs/memes/asset-manifest.json",
+      "target": "runs/edgy-new-batch-02-etag/inputs/memes/asset-manifest.json",
+      "sha256": "a9855f088ddbfb7567d027c4ca39372d243e83cbbc3ac88c9ec0ea29bc1416c2"
+    },
+    {
+      "source": "runs/edgy-new-batch-02-etag/inputs/memes/catalog.json",
+      "target": "runs/edgy-new-batch-02-etag/inputs/memes/catalog.json",
+      "sha256": "05c0879dd2b347f70deb4d2ff6fa907f5543b4cf6c2fe9a6e1bfb7e971c004ee"
+    },
+    {
+      "source": "runs/edgy-new-batch-02-etag/inputs/memes/M1.jpg",
+      "target": "runs/edgy-new-batch-02-etag/inputs/memes/M1.jpg",
+      "sha256": "a69238aa01364eaf0917cbd0ee91cae2b9974b72adcab01112bc7db4b8c76aae"
+    },
+    {
+      "source": "runs/edgy-new-batch-02-etag/inputs/skill/references/explanation.md",
+      "target": "runs/edgy-new-batch-02-etag/inputs/skill/references/explanation.md",
+      "sha256": "c49cee9aaae4fce20512d4214e2ddc9146e228d101cd7475df7f149e18d9b576"
+    },
+    {
+      "source": "runs/edgy-new-batch-02-etag/inputs/skill/references/facts.md",
+      "target": "runs/edgy-new-batch-02-etag/inputs/skill/references/facts.md",
+      "sha256": "e82052da0ee61a847a36fdec14e507a75635e552060ae269c7e0d2da03ffc8e7"
+    },
+    {
+      "source": "runs/edgy-new-batch-02-etag/inputs/skill/references/final.md",
+      "target": "runs/edgy-new-batch-02-etag/inputs/skill/references/final.md",
+      "sha256": "0a4abf2b599b87b55dbe39757bd4d634f170800c190cbaf97940c40e8e955b4d"
+    },
+    {
+      "source": "runs/edgy-new-batch-02-etag/inputs/skill/references/hook-transition.md",
+      "target": "runs/edgy-new-batch-02-etag/inputs/skill/references/hook-transition.md",
+      "sha256": "b23199394fe112406572742fc1217c58ce184690e45d35c09e51788a59783c05"
+    },
+    {
+      "source": "runs/edgy-new-batch-02-etag/inputs/skill/references/humor.md",
+      "target": "runs/edgy-new-batch-02-etag/inputs/skill/references/humor.md",
+      "sha256": "a8d307c21a4364368552745dca24fab1407e83e67e731c87cf69b0c550fdc88a"
+    },
+    {
+      "source": "runs/edgy-new-batch-02-etag/inputs/skill/references/memes.md",
+      "target": "runs/edgy-new-batch-02-etag/inputs/skill/references/memes.md",
+      "sha256": "62e9d193c453283182734393d3d3f9a884422c5854963a68e0cf773880f9ac79"
+    },
+    {
+      "source": "runs/edgy-new-batch-02-etag/inputs/skill/references/patterns.md",
+      "target": "runs/edgy-new-batch-02-etag/inputs/skill/references/patterns.md",
+      "sha256": "97116c309d9510f12773a25abe58a2785b32320aab126f3c43d19c9c45fde9d4"
+    },
+    {
+      "source": "runs/edgy-new-batch-02-etag/inputs/skill/references/spoken.md",
+      "target": "runs/edgy-new-batch-02-etag/inputs/skill/references/spoken.md",
+      "sha256": "b6f485fc33b78677c2f347b834595d31e6ef8f79f5c13a2747ca9c1a3fc9190f"
+    },
+    {
+      "source": "runs/edgy-new-batch-02-etag/inputs/skill/references/story.md",
+      "target": "runs/edgy-new-batch-02-etag/inputs/skill/references/story.md",
+      "sha256": "81202e7fd621b71ae65f7b0d162b008e29aad7036b11b4fc3e5d4b07d98f30df"
+    },
+    {
+      "source": "runs/edgy-new-batch-02-etag/inputs/skill/references/topics.md",
+      "target": "runs/edgy-new-batch-02-etag/inputs/skill/references/topics.md",
+      "sha256": "ab15788bbc6d74206e5cdf7377b4aaf233b9a5041c05ea35f8e2324203b31271"
+    },
+    {
+      "source": "runs/edgy-new-batch-02-etag/inputs/skill/references/workflow.md",
+      "target": "runs/edgy-new-batch-02-etag/inputs/skill/references/workflow.md",
+      "sha256": "a486a416dd8c83f10c5e20658cd9f10d1d07fbfdf0837ca120201e2438ab28c6"
+    },
+    {
+      "source": "runs/edgy-new-batch-02-etag/inputs/skill/scripts/run_store.py",
+      "target": "runs/edgy-new-batch-02-etag/inputs/skill/scripts/run_store.py",
+      "sha256": "f84d2497e3d95bdd41ca4d536e56f612862666f78fb41fb8e77bb2885b8578ea"
+    },
+    {
+      "source": "runs/edgy-new-batch-02-etag/inputs/skill/SKILL.md",
+      "target": "runs/edgy-new-batch-02-etag/inputs/skill/SKILL.md",
+      "sha256": "dd6d19c39a28b0a03d29f546cc7befbe975a8fe863740c54a281b09e7e544be2"
+    },
+    {
+      "source": "runs/edgy-new-batch-02-etag/inputs/skill-manifest.json",
+      "target": "runs/edgy-new-batch-02-etag/inputs/skill-manifest.json",
+      "sha256": "3b5b431fbbde55a385394018e35c70e5d878870063e992c5166f8442ae82e449"
+    },
+    {
+      "source": "runs/edgy-new-batch-02-etag/inputs/story-before-images-manifest.json",
+      "target": "runs/edgy-new-batch-02-etag/inputs/story-before-images-manifest.json",
+      "sha256": "bc33611b3ebc27858fb06057ca3a462a2c1dfe3acc69184bca263309570d1aed"
+    },
+    {
+      "source": "runs/edgy-new-batch-02-etag/inputs/story-before-images.md",
+      "target": "runs/edgy-new-batch-02-etag/inputs/story-before-images.md",
+      "sha256": "37fdcaba1c586482ed7c2f7936b87d8cbee06528871b1e5c67db0a8616cf1d55"
+    },
+    {
+      "source": "runs/edgy-new-batch-02-etag/montage.md",
+      "target": "runs/edgy-new-batch-02-etag/montage.md",
+      "sha256": "7367d2aa4586926064e994416a8498699d5585d2ab913c3de366a4f91e0df2bf"
+    },
+    {
+      "source": "runs/edgy-new-batch-02-etag/script-humor.md",
+      "target": "runs/edgy-new-batch-02-etag/script-humor.md",
+      "sha256": "c5765893927e5df787a998c48fe995036c142e891ecaab798e35e7bc3f253963"
+    },
+    {
+      "source": "runs/edgy-new-batch-02-etag/script-plain.md",
+      "target": "runs/edgy-new-batch-02-etag/script-plain.md",
+      "sha256": "706794f27082cc1bd4f866e1ebbe718861caa0aba93a95476a4535b41079851a"
+    },
+    {
+      "source": "runs/edgy-new-batch-02-etag/speech.txt",
+      "target": "runs/edgy-new-batch-02-etag/speech.txt",
+      "sha256": "9eed5bf08932e607aa61de7f873fec5d7f2682f72046ca7f27f69767fb51eb82"
+    },
+    {
+      "source": "runs/edgy-new-batch-02-etag/state.json",
+      "target": "runs/edgy-new-batch-02-etag/state.json",
+      "sha256": "8cb2f8c7657f4f518ce584e5312024b213f6fb1bb0f29ce79f0c4f705bf30f85"
+    },
+    {
+      "source": "runs/edgy-new-batch-02-etag/story-options.md",
+      "target": "runs/edgy-new-batch-02-etag/story-options.md",
+      "sha256": "c0db1627c7d945bec22e6efc92554cb6ef60b5e7eeae9766ec9cae61105ad04b"
+    },
+    {
+      "source": "runs/edgy-new-batch-02-etag/topics.md",
+      "target": "runs/edgy-new-batch-02-etag/topics.md",
+      "sha256": "f8ad7509274508d159b938304a1d51e08a478af191a528d60e8801540f4708dc"
+    },
+    {
+      "source": "runs/edgy-new-batch-02-atomic/brief.md",
+      "target": "runs/edgy-new-batch-02-atomic/brief.md",
+      "sha256": "119b534722e869682f4ba1e553203a6aae345b47cec4d4bf1bad55ab3d57d44b"
+    },
+    {
+      "source": "runs/edgy-new-batch-02-atomic/editorial-notes.md",
+      "target": "runs/edgy-new-batch-02-atomic/editorial-notes.md",
+      "sha256": "ea75dabb396349de547d9ef45275991f0a449426281090c3562cc4ee39a4ee1b"
+    },
+    {
+      "source": "runs/edgy-new-batch-02-atomic/explanation.md",
+      "target": "runs/edgy-new-batch-02-atomic/explanation.md",
+      "sha256": "6f69e7eabbfa58a97ac58ffa27132b5ede34779c07f143da7eddb6d85c178405"
+    },
+    {
+      "source": "runs/edgy-new-batch-02-atomic/facts.md",
+      "target": "runs/edgy-new-batch-02-atomic/facts.md",
+      "sha256": "7d28a3c3fe7c8397381248bd8f500d6399e07e2418d4730d73e0d4ed083c4849"
+    },
+    {
+      "source": "runs/edgy-new-batch-02-atomic/final.md",
+      "target": "runs/edgy-new-batch-02-atomic/final.md",
+      "sha256": "507fba2373d8874dde520de90765b83b11865fbfd1f20d770a722cc468a5b94a"
+    },
+    {
+      "source": "runs/edgy-new-batch-02-atomic/history/brief/0001.md",
+      "target": "runs/edgy-new-batch-02-atomic/history/brief/0001.md",
+      "sha256": "119b534722e869682f4ba1e553203a6aae345b47cec4d4bf1bad55ab3d57d44b"
+    },
+    {
+      "source": "runs/edgy-new-batch-02-atomic/history/explanation/0001.md",
+      "target": "runs/edgy-new-batch-02-atomic/history/explanation/0001.md",
+      "sha256": "6f69e7eabbfa58a97ac58ffa27132b5ede34779c07f143da7eddb6d85c178405"
+    },
+    {
+      "source": "runs/edgy-new-batch-02-atomic/history/facts/0001.md",
+      "target": "runs/edgy-new-batch-02-atomic/history/facts/0001.md",
+      "sha256": "7d28a3c3fe7c8397381248bd8f500d6399e07e2418d4730d73e0d4ed083c4849"
+    },
+    {
+      "source": "runs/edgy-new-batch-02-atomic/history/final/0001.md",
+      "target": "runs/edgy-new-batch-02-atomic/history/final/0001.md",
+      "sha256": "507fba2373d8874dde520de90765b83b11865fbfd1f20d770a722cc468a5b94a"
+    },
+    {
+      "source": "runs/edgy-new-batch-02-atomic/history/humor/0001.md",
+      "target": "runs/edgy-new-batch-02-atomic/history/humor/0001.md",
+      "sha256": "269ddb90a057b8e6bbc075e4e0b9460dc420a816d295cd5dc2f0ae8c10c6dffe"
+    },
+    {
+      "source": "runs/edgy-new-batch-02-atomic/history/plain/0001.md",
+      "target": "runs/edgy-new-batch-02-atomic/history/plain/0001.md",
+      "sha256": "24911de710a503111fa34134144d4a8c474cb17d54fdba99c5ee89f5a908ee17"
+    },
+    {
+      "source": "runs/edgy-new-batch-02-atomic/history/story/0001.md",
+      "target": "runs/edgy-new-batch-02-atomic/history/story/0001.md",
+      "sha256": "54550fa1014090a7e646cc128d443100bb0ea09c5ea3d3918373e56934dc0a9f"
+    },
+    {
+      "source": "runs/edgy-new-batch-02-atomic/history/topics/0001.md",
+      "target": "runs/edgy-new-batch-02-atomic/history/topics/0001.md",
+      "sha256": "45c074fcd7e45e26db97e775f892d3f1b03bf40ba677e1a10b2582526b6ec9fe"
+    },
+    {
+      "source": "runs/edgy-new-batch-02-atomic/inputs/brief-original.md",
+      "target": "runs/edgy-new-batch-02-atomic/inputs/brief-original.md",
+      "sha256": "119b534722e869682f4ba1e553203a6aae345b47cec4d4bf1bad55ab3d57d44b"
+    },
+    {
+      "source": "runs/edgy-new-batch-02-atomic/inputs/memes/asset-manifest.json",
+      "target": "runs/edgy-new-batch-02-atomic/inputs/memes/asset-manifest.json",
+      "sha256": "febe4d6824df4550362ccd53061c026e65853069e7640eb5bab094c5a25c08ad"
+    },
+    {
+      "source": "runs/edgy-new-batch-02-atomic/inputs/memes/catalog.json",
+      "target": "runs/edgy-new-batch-02-atomic/inputs/memes/catalog.json",
+      "sha256": "541d05472cb2ac93c692b316b5f319796f9480d9242325d4a0185fcb3ca77c85"
+    },
+    {
+      "source": "runs/edgy-new-batch-02-atomic/inputs/memes/M1.jpg",
+      "target": "runs/edgy-new-batch-02-atomic/inputs/memes/M1.jpg",
+      "sha256": "4e7f8921d9c3a973f325b44bf7bb74ba9e9eaa195435a9e85f88da1c0f057292"
+    },
+    {
+      "source": "runs/edgy-new-batch-02-atomic/inputs/skill/references/explanation.md",
+      "target": "runs/edgy-new-batch-02-atomic/inputs/skill/references/explanation.md",
+      "sha256": "c49cee9aaae4fce20512d4214e2ddc9146e228d101cd7475df7f149e18d9b576"
+    },
+    {
+      "source": "runs/edgy-new-batch-02-atomic/inputs/skill/references/facts.md",
+      "target": "runs/edgy-new-batch-02-atomic/inputs/skill/references/facts.md",
+      "sha256": "e82052da0ee61a847a36fdec14e507a75635e552060ae269c7e0d2da03ffc8e7"
+    },
+    {
+      "source": "runs/edgy-new-batch-02-atomic/inputs/skill/references/final.md",
+      "target": "runs/edgy-new-batch-02-atomic/inputs/skill/references/final.md",
+      "sha256": "0a4abf2b599b87b55dbe39757bd4d634f170800c190cbaf97940c40e8e955b4d"
+    },
+    {
+      "source": "runs/edgy-new-batch-02-atomic/inputs/skill/references/hook-transition.md",
+      "target": "runs/edgy-new-batch-02-atomic/inputs/skill/references/hook-transition.md",
+      "sha256": "b23199394fe112406572742fc1217c58ce184690e45d35c09e51788a59783c05"
+    },
+    {
+      "source": "runs/edgy-new-batch-02-atomic/inputs/skill/references/humor.md",
+      "target": "runs/edgy-new-batch-02-atomic/inputs/skill/references/humor.md",
+      "sha256": "a8d307c21a4364368552745dca24fab1407e83e67e731c87cf69b0c550fdc88a"
+    },
+    {
+      "source": "runs/edgy-new-batch-02-atomic/inputs/skill/references/memes.md",
+      "target": "runs/edgy-new-batch-02-atomic/inputs/skill/references/memes.md",
+      "sha256": "62e9d193c453283182734393d3d3f9a884422c5854963a68e0cf773880f9ac79"
+    },
+    {
+      "source": "runs/edgy-new-batch-02-atomic/inputs/skill/references/patterns.md",
+      "target": "runs/edgy-new-batch-02-atomic/inputs/skill/references/patterns.md",
+      "sha256": "97116c309d9510f12773a25abe58a2785b32320aab126f3c43d19c9c45fde9d4"
+    },
+    {
+      "source": "runs/edgy-new-batch-02-atomic/inputs/skill/references/spoken.md",
+      "target": "runs/edgy-new-batch-02-atomic/inputs/skill/references/spoken.md",
+      "sha256": "b6f485fc33b78677c2f347b834595d31e6ef8f79f5c13a2747ca9c1a3fc9190f"
+    },
+    {
+      "source": "runs/edgy-new-batch-02-atomic/inputs/skill/references/story.md",
+      "target": "runs/edgy-new-batch-02-atomic/inputs/skill/references/story.md",
+      "sha256": "81202e7fd621b71ae65f7b0d162b008e29aad7036b11b4fc3e5d4b07d98f30df"
+    },
+    {
+      "source": "runs/edgy-new-batch-02-atomic/inputs/skill/references/topics.md",
+      "target": "runs/edgy-new-batch-02-atomic/inputs/skill/references/topics.md",
+      "sha256": "ab15788bbc6d74206e5cdf7377b4aaf233b9a5041c05ea35f8e2324203b31271"
+    },
+    {
+      "source": "runs/edgy-new-batch-02-atomic/inputs/skill/references/workflow.md",
+      "target": "runs/edgy-new-batch-02-atomic/inputs/skill/references/workflow.md",
+      "sha256": "a486a416dd8c83f10c5e20658cd9f10d1d07fbfdf0837ca120201e2438ab28c6"
+    },
+    {
+      "source": "runs/edgy-new-batch-02-atomic/inputs/skill/scripts/run_store.py",
+      "target": "runs/edgy-new-batch-02-atomic/inputs/skill/scripts/run_store.py",
+      "sha256": "f84d2497e3d95bdd41ca4d536e56f612862666f78fb41fb8e77bb2885b8578ea"
+    },
+    {
+      "source": "runs/edgy-new-batch-02-atomic/inputs/skill/SKILL.md",
+      "target": "runs/edgy-new-batch-02-atomic/inputs/skill/SKILL.md",
+      "sha256": "dd6d19c39a28b0a03d29f546cc7befbe975a8fe863740c54a281b09e7e544be2"
+    },
+    {
+      "source": "runs/edgy-new-batch-02-atomic/inputs/skill-manifest.json",
+      "target": "runs/edgy-new-batch-02-atomic/inputs/skill-manifest.json",
+      "sha256": "3b5b431fbbde55a385394018e35c70e5d878870063e992c5166f8442ae82e449"
+    },
+    {
+      "source": "runs/edgy-new-batch-02-atomic/inputs/story-before-images-manifest.json",
+      "target": "runs/edgy-new-batch-02-atomic/inputs/story-before-images-manifest.json",
+      "sha256": "aa6ebc9893a15f961194e90d6dea35d4a4b54749bbe5836474027727efc42753"
+    },
+    {
+      "source": "runs/edgy-new-batch-02-atomic/inputs/story-before-images.md",
+      "target": "runs/edgy-new-batch-02-atomic/inputs/story-before-images.md",
+      "sha256": "ac7838d6469635bff0653108c76fc732a6c0fa8344145e3e020813082bbc5947"
+    },
+    {
+      "source": "runs/edgy-new-batch-02-atomic/montage.md",
+      "target": "runs/edgy-new-batch-02-atomic/montage.md",
+      "sha256": "52777b9bf2db6926bc4095acd2f19ff16063e21bf5a728262e1a5097c126cd51"
+    },
+    {
+      "source": "runs/edgy-new-batch-02-atomic/script-humor.md",
+      "target": "runs/edgy-new-batch-02-atomic/script-humor.md",
+      "sha256": "269ddb90a057b8e6bbc075e4e0b9460dc420a816d295cd5dc2f0ae8c10c6dffe"
+    },
+    {
+      "source": "runs/edgy-new-batch-02-atomic/script-plain.md",
+      "target": "runs/edgy-new-batch-02-atomic/script-plain.md",
+      "sha256": "24911de710a503111fa34134144d4a8c474cb17d54fdba99c5ee89f5a908ee17"
+    },
+    {
+      "source": "runs/edgy-new-batch-02-atomic/speech.txt",
+      "target": "runs/edgy-new-batch-02-atomic/speech.txt",
+      "sha256": "d944ac0a4712126da0e65a167600de77c8c72982ea835b380e43a498911e0dc7"
+    },
+    {
+      "source": "runs/edgy-new-batch-02-atomic/state.json",
+      "target": "runs/edgy-new-batch-02-atomic/state.json",
+      "sha256": "3d7be6c57c77484f5b537a66c58354fa92a2dfc31692b5a0cd25e1283c3e9eab"
+    },
+    {
+      "source": "runs/edgy-new-batch-02-atomic/story-options.md",
+      "target": "runs/edgy-new-batch-02-atomic/story-options.md",
+      "sha256": "54550fa1014090a7e646cc128d443100bb0ea09c5ea3d3918373e56934dc0a9f"
+    },
+    {
+      "source": "runs/edgy-new-batch-02-atomic/topics.md",
+      "target": "runs/edgy-new-batch-02-atomic/topics.md",
+      "sha256": "45c074fcd7e45e26db97e775f892d3f1b03bf40ba677e1a10b2582526b6ec9fe"
+    },
+    {
+      "source": "runs/edgy-new-batch-02-leak/brief.md",
+      "target": "runs/edgy-new-batch-02-leak/brief.md",
+      "sha256": "1bd3057167795352039dbbe13738100f1d8d1c1d526170868a08d3d263774bed"
+    },
+    {
+      "source": "runs/edgy-new-batch-02-leak/editorial-notes.md",
+      "target": "runs/edgy-new-batch-02-leak/editorial-notes.md",
+      "sha256": "d683ae1cb8f63d9e1e8d88837a82dd3f2cccdb341498131678bc6615260696e1"
+    },
+    {
+      "source": "runs/edgy-new-batch-02-leak/explanation.md",
+      "target": "runs/edgy-new-batch-02-leak/explanation.md",
+      "sha256": "b9cf2ecb38300399760b9e37f40e386af4cae829f9dd8d790de85619376b6541"
+    },
+    {
+      "source": "runs/edgy-new-batch-02-leak/facts.md",
+      "target": "runs/edgy-new-batch-02-leak/facts.md",
+      "sha256": "e63665b4c8871ff896ef7ef06ebff18c78cb3809fdf94187a63e7b2143025f0e"
+    },
+    {
+      "source": "runs/edgy-new-batch-02-leak/final.md",
+      "target": "runs/edgy-new-batch-02-leak/final.md",
+      "sha256": "dbbdd4bd6d5b1cbcf335931c677f2d874e40437498a7cfefc23016e26a14e804"
+    },
+    {
+      "source": "runs/edgy-new-batch-02-leak/history/brief/0001.md",
+      "target": "runs/edgy-new-batch-02-leak/history/brief/0001.md",
+      "sha256": "1bd3057167795352039dbbe13738100f1d8d1c1d526170868a08d3d263774bed"
+    },
+    {
+      "source": "runs/edgy-new-batch-02-leak/history/explanation/0001.md",
+      "target": "runs/edgy-new-batch-02-leak/history/explanation/0001.md",
+      "sha256": "b9cf2ecb38300399760b9e37f40e386af4cae829f9dd8d790de85619376b6541"
+    },
+    {
+      "source": "runs/edgy-new-batch-02-leak/history/facts/0001.md",
+      "target": "runs/edgy-new-batch-02-leak/history/facts/0001.md",
+      "sha256": "e63665b4c8871ff896ef7ef06ebff18c78cb3809fdf94187a63e7b2143025f0e"
+    },
+    {
+      "source": "runs/edgy-new-batch-02-leak/history/final/0001.md",
+      "target": "runs/edgy-new-batch-02-leak/history/final/0001.md",
+      "sha256": "dbbdd4bd6d5b1cbcf335931c677f2d874e40437498a7cfefc23016e26a14e804"
+    },
+    {
+      "source": "runs/edgy-new-batch-02-leak/history/humor/0001.md",
+      "target": "runs/edgy-new-batch-02-leak/history/humor/0001.md",
+      "sha256": "e34a4579b9ef900e3331d0439ba003c0b6491986e134002afda0652e0fef636e"
+    },
+    {
+      "source": "runs/edgy-new-batch-02-leak/history/plain/0001.md",
+      "target": "runs/edgy-new-batch-02-leak/history/plain/0001.md",
+      "sha256": "226671a7690edff7ab126af5203161b123876826618f208600b28553223b6d50"
+    },
+    {
+      "source": "runs/edgy-new-batch-02-leak/history/story/0001.md",
+      "target": "runs/edgy-new-batch-02-leak/history/story/0001.md",
+      "sha256": "80f38d12f95f34db939e1c741fcb0d11a7048c900a9c933a1aea49be9c67c539"
+    },
+    {
+      "source": "runs/edgy-new-batch-02-leak/history/topics/0001.md",
+      "target": "runs/edgy-new-batch-02-leak/history/topics/0001.md",
+      "sha256": "d8d2a0d79cf2ef94069647a2393882075fe99bbb3463730348c4d159ec07f920"
+    },
+    {
+      "source": "runs/edgy-new-batch-02-leak/inputs/brief-original.md",
+      "target": "runs/edgy-new-batch-02-leak/inputs/brief-original.md",
+      "sha256": "1bd3057167795352039dbbe13738100f1d8d1c1d526170868a08d3d263774bed"
+    },
+    {
+      "source": "runs/edgy-new-batch-02-leak/inputs/memes/asset-manifest.json",
+      "target": "runs/edgy-new-batch-02-leak/inputs/memes/asset-manifest.json",
+      "sha256": "5ce0942ac334981841ea6998d1ed0ed4cf09e25aff7cf4b941eac64d1bc6f7b9"
+    },
+    {
+      "source": "runs/edgy-new-batch-02-leak/inputs/memes/catalog.json",
+      "target": "runs/edgy-new-batch-02-leak/inputs/memes/catalog.json",
+      "sha256": "62d75810807865deca720818e9c482d8c716fa27f17ad1084a2ad435979e2c21"
+    },
+    {
+      "source": "runs/edgy-new-batch-02-leak/inputs/memes/M1.jpg",
+      "target": "runs/edgy-new-batch-02-leak/inputs/memes/M1.jpg",
+      "sha256": "c6b0bcbe4e6476bb87ad2cf0ab42e4786abc42e7809f5edb466b4edd7db689bd"
+    },
+    {
+      "source": "runs/edgy-new-batch-02-leak/inputs/skill/references/explanation.md",
+      "target": "runs/edgy-new-batch-02-leak/inputs/skill/references/explanation.md",
+      "sha256": "c49cee9aaae4fce20512d4214e2ddc9146e228d101cd7475df7f149e18d9b576"
+    },
+    {
+      "source": "runs/edgy-new-batch-02-leak/inputs/skill/references/facts.md",
+      "target": "runs/edgy-new-batch-02-leak/inputs/skill/references/facts.md",
+      "sha256": "e82052da0ee61a847a36fdec14e507a75635e552060ae269c7e0d2da03ffc8e7"
+    },
+    {
+      "source": "runs/edgy-new-batch-02-leak/inputs/skill/references/final.md",
+      "target": "runs/edgy-new-batch-02-leak/inputs/skill/references/final.md",
+      "sha256": "0a4abf2b599b87b55dbe39757bd4d634f170800c190cbaf97940c40e8e955b4d"
+    },
+    {
+      "source": "runs/edgy-new-batch-02-leak/inputs/skill/references/hook-transition.md",
+      "target": "runs/edgy-new-batch-02-leak/inputs/skill/references/hook-transition.md",
+      "sha256": "b23199394fe112406572742fc1217c58ce184690e45d35c09e51788a59783c05"
+    },
+    {
+      "source": "runs/edgy-new-batch-02-leak/inputs/skill/references/humor.md",
+      "target": "runs/edgy-new-batch-02-leak/inputs/skill/references/humor.md",
+      "sha256": "a8d307c21a4364368552745dca24fab1407e83e67e731c87cf69b0c550fdc88a"
+    },
+    {
+      "source": "runs/edgy-new-batch-02-leak/inputs/skill/references/memes.md",
+      "target": "runs/edgy-new-batch-02-leak/inputs/skill/references/memes.md",
+      "sha256": "62e9d193c453283182734393d3d3f9a884422c5854963a68e0cf773880f9ac79"
+    },
+    {
+      "source": "runs/edgy-new-batch-02-leak/inputs/skill/references/patterns.md",
+      "target": "runs/edgy-new-batch-02-leak/inputs/skill/references/patterns.md",
+      "sha256": "97116c309d9510f12773a25abe58a2785b32320aab126f3c43d19c9c45fde9d4"
+    },
+    {
+      "source": "runs/edgy-new-batch-02-leak/inputs/skill/references/spoken.md",
+      "target": "runs/edgy-new-batch-02-leak/inputs/skill/references/spoken.md",
+      "sha256": "b6f485fc33b78677c2f347b834595d31e6ef8f79f5c13a2747ca9c1a3fc9190f"
+    },
+    {
+      "source": "runs/edgy-new-batch-02-leak/inputs/skill/references/story.md",
+      "target": "runs/edgy-new-batch-02-leak/inputs/skill/references/story.md",
+      "sha256": "81202e7fd621b71ae65f7b0d162b008e29aad7036b11b4fc3e5d4b07d98f30df"
+    },
+    {
+      "source": "runs/edgy-new-batch-02-leak/inputs/skill/references/topics.md",
+      "target": "runs/edgy-new-batch-02-leak/inputs/skill/references/topics.md",
+      "sha256": "ab15788bbc6d74206e5cdf7377b4aaf233b9a5041c05ea35f8e2324203b31271"
+    },
+    {
+      "source": "runs/edgy-new-batch-02-leak/inputs/skill/references/workflow.md",
+      "target": "runs/edgy-new-batch-02-leak/inputs/skill/references/workflow.md",
+      "sha256": "a486a416dd8c83f10c5e20658cd9f10d1d07fbfdf0837ca120201e2438ab28c6"
+    },
+    {
+      "source": "runs/edgy-new-batch-02-leak/inputs/skill/scripts/run_store.py",
+      "target": "runs/edgy-new-batch-02-leak/inputs/skill/scripts/run_store.py",
+      "sha256": "f84d2497e3d95bdd41ca4d536e56f612862666f78fb41fb8e77bb2885b8578ea"
+    },
+    {
+      "source": "runs/edgy-new-batch-02-leak/inputs/skill/SKILL.md",
+      "target": "runs/edgy-new-batch-02-leak/inputs/skill/SKILL.md",
+      "sha256": "dd6d19c39a28b0a03d29f546cc7befbe975a8fe863740c54a281b09e7e544be2"
+    },
+    {
+      "source": "runs/edgy-new-batch-02-leak/inputs/skill-manifest.json",
+      "target": "runs/edgy-new-batch-02-leak/inputs/skill-manifest.json",
+      "sha256": "3b5b431fbbde55a385394018e35c70e5d878870063e992c5166f8442ae82e449"
+    },
+    {
+      "source": "runs/edgy-new-batch-02-leak/inputs/story-before-images-manifest.json",
+      "target": "runs/edgy-new-batch-02-leak/inputs/story-before-images-manifest.json",
+      "sha256": "6a6830caefb649edb36b57d37a43f3180ebbb6264b939e39a00a37b60f571914"
+    },
+    {
+      "source": "runs/edgy-new-batch-02-leak/inputs/story-before-images.md",
+      "target": "runs/edgy-new-batch-02-leak/inputs/story-before-images.md",
+      "sha256": "56ab2fad54bca44fdd7628b0a06b4e4e49c145aa9716696cb024b3a87a83fd41"
+    },
+    {
+      "source": "runs/edgy-new-batch-02-leak/montage.md",
+      "target": "runs/edgy-new-batch-02-leak/montage.md",
+      "sha256": "346a62b4257b934648659226a467249fadba5b42412567a592169f02bb264bb0"
+    },
+    {
+      "source": "runs/edgy-new-batch-02-leak/script-humor.md",
+      "target": "runs/edgy-new-batch-02-leak/script-humor.md",
+      "sha256": "e34a4579b9ef900e3331d0439ba003c0b6491986e134002afda0652e0fef636e"
+    },
+    {
+      "source": "runs/edgy-new-batch-02-leak/script-plain.md",
+      "target": "runs/edgy-new-batch-02-leak/script-plain.md",
+      "sha256": "226671a7690edff7ab126af5203161b123876826618f208600b28553223b6d50"
+    },
+    {
+      "source": "runs/edgy-new-batch-02-leak/speech.txt",
+      "target": "runs/edgy-new-batch-02-leak/speech.txt",
+      "sha256": "bcc21154e0a2be25c523fe5c891ead5d838befcd803e8e0200fdd85aea0420e6"
+    },
+    {
+      "source": "runs/edgy-new-batch-02-leak/state.json",
+      "target": "runs/edgy-new-batch-02-leak/state.json",
+      "sha256": "9f47fe9727a33512671c001f37ca7f0ebe6003f6d606c070603cbec9cc43dd42"
+    },
+    {
+      "source": "runs/edgy-new-batch-02-leak/story-options.md",
+      "target": "runs/edgy-new-batch-02-leak/story-options.md",
+      "sha256": "80f38d12f95f34db939e1c741fcb0d11a7048c900a9c933a1aea49be9c67c539"
+    },
+    {
+      "source": "runs/edgy-new-batch-02-leak/topics.md",
+      "target": "runs/edgy-new-batch-02-leak/topics.md",
+      "sha256": "d8d2a0d79cf2ef94069647a2393882075fe99bbb3463730348c4d159ec07f920"
+    }
+  ]
+}

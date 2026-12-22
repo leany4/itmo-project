@@ -1,0 +1,13 @@
+{
+  "id": "M1",
+  "source": "https://imgflip.com/memetemplate/190265254/Not-stonks",
+  "path": "inputs/memes/M1.jpg",
+  "sha256": "4e7f8921d9c3a973f325b44bf7bb74ba9e9eaa195435a9e85f88da1c0f057292",
+  "description": "Стилизованный человек в костюме перед падающим графиком, подпись not stonks. Обозначает неудачную карьерную/деловую ставку; график не является реальными рыночными данными из сценария.",
+  "search_log": "not stonks → Not stonks",
+  "tool": "CUA in-app browser, pageAssets export",
+  "accessed": "2026-12-07",
+  "original_author": "unknown",
+  "montage": "Показать на «стартапа, который закрылся» до конца первого абзаца. Сохранить короткую исходную подпись, нового текста не добавлять.",
+  "human_review": null
+}

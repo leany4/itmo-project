@@ -1,0 +1,13 @@
+{
+  "id": "M1",
+  "source": "https://imgflip.com/memetemplate/Roll-Safe-Think-About-It",
+  "path": "inputs/memes/M1.jpg",
+  "sha256": "c6b0bcbe4e6476bb87ad2cf0ab42e4786abc42e7809f5edb466b4edd7db689bd",
+  "description": "Улыбающийся мужчина касается пальцем виска. Подписи нет. Усиливает самодовольную мнимую хитрость, а не делает утверждение об интеллекте изображённого человека.",
+  "search_log": "roll safe → Roll Safe Think About It",
+  "tool": "CUA in-app browser, pageAssets export",
+  "accessed": "2026-12-07",
+  "original_author": "unknown",
+  "montage": "Показать на «теперь называет себя гением» и убрать после второй фразы про Google. Новую подпись и звук не добавлять.",
+  "human_review": null
+}

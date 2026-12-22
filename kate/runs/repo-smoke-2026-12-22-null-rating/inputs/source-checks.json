@@ -1,0 +1,12 @@
+{
+  "date": "2026-12-22",
+  "actor": "codex",
+  "method": "web search, then opening both official PostgreSQL 17 documentation pages",
+  "sources": [
+    {"url": "https://www.postgresql.org/docs/17/functions-aggregate.html", "supports": ["F1", "F2", "F3"], "checked_on": "2026-12-22"},
+    {"url": "https://www.postgresql.org/docs/17/sql-expressions.html", "supports": ["F3"], "checked_on": "2026-12-22"}
+  ],
+  "example": "Synthetic survey; no real user data",
+  "postgresql_server_run": false,
+  "local_sql_check": "The portable CTE is executed using Python stdlib SQLite; see docs/migration-checks.json"
+}

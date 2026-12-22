@@ -1,0 +1,13 @@
+{
+  "id": "M1",
+  "source": "https://imgflip.com/memetemplate/17574762/Nerd-Rage",
+  "path": "inputs/memes/M1.jpg",
+  "sha256": "35f56cbfe525973c31dc4eb7768ceb857125f74294b53b8013a551667b3258f9",
+  "description": "Мужчина кричит в гарнитуру, подписи нет. Не установлено, что он играет именно в CS или произносит слова из шутки; это реакционный образ, не факт о человеке.",
+  "search_log": "Imgflip gamer rage → Nerd Rage",
+  "tool": "CUA in-app browser, pageAssets export",
+  "accessed": "2026-12-07",
+  "original_author": "unknown",
+  "montage": "Показать с «Сосед так орёт в CS» до «старшей по подъезду», затем убрать перед переходом к API. Новая подпись и звук не нужны.",
+  "human_review": null
+}

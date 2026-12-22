@@ -1,0 +1,124 @@
+{
+  "date": "2026-12-22",
+  "branch": "main",
+  "head_unchanged": true,
+  "leanya_unchanged": true,
+  "copied_files": 269,
+  "copied_hashes_match": true,
+  "run_hashes_match": true,
+  "live_markdown_links_valid": true,
+  "historical_relative_link_notes": [
+    [
+      "runs/edgy-hooks-full-01-health/history/final/0001.md",
+      "inputs/memes/M1.jpg"
+    ],
+    [
+      "runs/edgy-hooks-full-01-limit/history/final/0001.md",
+      "inputs/memes/M1.jpg"
+    ],
+    [
+      "runs/edgy-hooks-full-01-retry/history/final/0001.md",
+      "inputs/memes/M1.jpg"
+    ],
+    [
+      "runs/edgy-new-batch-02-atomic/history/final/0001.md",
+      "inputs/memes/M1.jpg"
+    ],
+    [
+      "runs/edgy-new-batch-02-etag/history/final/0001.md",
+      "inputs/memes/M1.jpg"
+    ],
+    [
+      "runs/edgy-new-batch-02-leak/history/final/0001.md",
+      "inputs/memes/M1.jpg"
+    ],
+    [
+      "runs/repo-smoke-2026-12-22-null-rating/history/final/0001.md",
+      "inputs/memes/M1.jpg"
+    ],
+    [
+      "runs/repo-smoke-2026-12-22-null-rating/history/final/0001.md",
+      "facts.md"
+    ],
+    [
+      "runs/repo-smoke-2026-12-22-null-rating/history/final/0001.md",
+      "speech.txt"
+    ],
+    [
+      "runs/repo-smoke-2026-12-22-null-rating/history/final/0001.md",
+      "montage.md"
+    ],
+    [
+      "runs/repo-smoke-2026-12-22-null-rating/history/story/0001.md",
+      "inputs/memes/M1.jpg"
+    ]
+  ],
+  "tests_exit_code": 0,
+  "python": "3.12.10",
+  "smoke_run": {
+    "mode": "auto",
+    "approval": "pending",
+    "choices": {
+      "topics": {
+        "id": "T1",
+        "actor": "codex",
+        "revision": 2
+      },
+      "story": {
+        "id": "S1",
+        "actor": "codex",
+        "revision": 1
+      }
+    },
+    "stages": {
+      "topics": {
+        "status": "current",
+        "revision": 2
+      },
+      "facts": {
+        "status": "current",
+        "revision": 1
+      },
+      "explanation": {
+        "status": "current",
+        "revision": 1
+      },
+      "story": {
+        "status": "current",
+        "revision": 1
+      },
+      "plain": {
+        "status": "current",
+        "revision": 1
+      },
+      "humor": {
+        "status": "current",
+        "revision": 1
+      },
+      "final": {
+        "status": "current",
+        "revision": 1
+      }
+    },
+    "unobserved_edits": [],
+    "brief_status": "current",
+    "next": null,
+    "selection_required": null
+  },
+  "sql_example": {
+    "engine": "SQLite 3.49.1",
+    "result": [
+      10,
+      2,
+      5.0
+    ],
+    "expected": [
+      10,
+      2,
+      5.0
+    ],
+    "postgresql_server_executed": false,
+    "postgresql_semantics_checked_against_official_docs": true
+  },
+  "speech_words": 130
+}

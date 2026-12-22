@@ -1,0 +1,229 @@
+{
+  "schema": 1,
+  "created_utc": "2026-12-07T13:56:55+00:00",
+  "mode": "auto",
+  "brief": {
+    "revision": 1,
+    "sha256": "ce735163390ccefbd6421727a9c45decee6ab9d101cf8f97fff184f88fb7eb7f",
+    "status": "current",
+    "archive": "history/brief/0001.md",
+    "actor": "codex"
+  },
+  "stages": {
+    "topics": {
+      "revision": 1,
+      "sha256": "d13b90d498514c2412fb71c03649f57bbaf1d7493c692f3c4882559b249f9e4e",
+      "status": "current",
+      "archive": "history/topics/0001.md",
+      "actor": "codex",
+      "basis": {
+        "brief": 1
+      },
+      "choices": {}
+    },
+    "facts": {
+      "revision": 1,
+      "sha256": "4d4790a32810d8e5403043b502596ecf78e7c4d9b3f23929f22b4951be892c4f",
+      "status": "current",
+      "archive": "history/facts/0001.md",
+      "actor": "codex",
+      "basis": {
+        "brief": 1,
+        "topics": 1
+      },
+      "choices": {
+        "topics": "T1"
+      }
+    },
+    "explanation": {
+      "revision": 1,
+      "sha256": "ca1d6be76d576c3aae7cdd3d69640f9687a6fb755a49d49ff99f78ed26b2d8ef",
+      "status": "current",
+      "archive": "history/explanation/0001.md",
+      "actor": "codex",
+      "basis": {
+        "brief": 1,
+        "topics": 1,
+        "facts": 1
+      },
+      "choices": {
+        "topics": "T1"
+      }
+    },
+    "story": {
+      "revision": 1,
+      "sha256": "9bc11fc6d6731d246ed555e8f4c0cdffd45b2cff60f88f83dee2216e9c05b26c",
+      "status": "current",
+      "archive": "history/story/0001.md",
+      "actor": "codex",
+      "basis": {
+        "brief": 1,
+        "topics": 1,
+        "facts": 1,
+        "explanation": 1
+      },
+      "choices": {
+        "topics": "T1"
+      }
+    },
+    "plain": {
+      "revision": 1,
+      "sha256": "73542ec120b9666b8694e4ef64296059dc9f8bc3bad610001d1937559b6ae165",
+      "status": "current",
+      "archive": "history/plain/0001.md",
+      "actor": "codex",
+      "basis": {
+        "brief": 1,
+        "topics": 1,
+        "facts": 1,
+        "explanation": 1,
+        "story": 1
+      },
+      "choices": {
+        "topics": "T1",
+        "story": "S1"
+      }
+    },
+    "humor": {
+      "revision": 1,
+      "sha256": "9938264a0c42e753d1741c607fe601dadbfbb816fd8f8ac6abf373f5f6105dc2",
+      "status": "current",
+      "archive": "history/humor/0001.md",
+      "actor": "codex",
+      "basis": {
+        "brief": 1,
+        "topics": 1,
+        "facts": 1,
+        "explanation": 1,
+        "story": 1,
+        "plain": 1
+      },
+      "choices": {
+        "topics": "T1",
+        "story": "S1"
+      }
+    },
+    "final": {
+      "revision": 1,
+      "sha256": "77ca61993ebb7d36c25ec2f10a45238794baf246ca669e9e837a176bf231e53d",
+      "status": "current",
+      "archive": "history/final/0001.md",
+      "actor": "codex",
+      "basis": {
+        "brief": 1,
+        "topics": 1,
+        "facts": 1,
+        "explanation": 1,
+        "story": 1,
+        "plain": 1,
+        "humor": 1
+      },
+      "choices": {
+        "topics": "T1",
+        "story": "S1"
+      }
+    }
+  },
+  "choices": {
+    "topics": {
+      "id": "T1",
+      "actor": "codex",
+      "revision": 1
+    },
+    "story": {
+      "id": "S1",
+      "actor": "codex",
+      "revision": 1
+    }
+  },
+  "approval": "pending",
+  "events": [
+    {
+      "utc": "2026-12-07T13:56:55+00:00",
+      "action": "snapshot",
+      "stage": "brief",
+      "revision": 1,
+      "actor": "codex",
+      "note": "Initial supplied brief"
+    },
+    {
+      "utc": "2026-12-07T13:56:55+00:00",
+      "action": "snapshot",
+      "stage": "topics",
+      "revision": 1,
+      "actor": "codex",
+      "note": "Выбрана тема для полного текста с учётом актуальных правок"
+    },
+    {
+      "utc": "2026-12-07T13:56:55+00:00",
+      "action": "choose",
+      "stage": "topics",
+      "option": "T1",
+      "actor": "codex",
+      "note": "Выбрана тема для полного текста с учётом актуальных правок"
+    },
+    {
+      "utc": "2026-12-07T13:58:01+00:00",
+      "action": "snapshot",
+      "stage": "facts",
+      "revision": 1,
+      "actor": "codex",
+      "note": "Проверены источники, затем объяснён один случай с условиями и последствиями"
+    },
+    {
+      "utc": "2026-12-07T13:58:01+00:00",
+      "action": "snapshot",
+      "stage": "explanation",
+      "revision": 1,
+      "actor": "codex",
+      "note": "Проверены источники, затем объяснён один случай с условиями и последствиями"
+    },
+    {
+      "utc": "2026-12-07T14:03:08+00:00",
+      "action": "snapshot",
+      "stage": "story",
+      "revision": 1,
+      "actor": "codex",
+      "note": "Выбран замысел с новой просмотренной картинкой после словесного хука"
+    },
+    {
+      "utc": "2026-12-07T14:03:08+00:00",
+      "action": "choose",
+      "stage": "story",
+      "option": "S1",
+      "actor": "codex",
+      "note": "Выбран замысел с новой просмотренной картинкой после словесного хука"
+    },
+    {
+      "utc": "2026-12-07T14:03:08+00:00",
+      "action": "snapshot",
+      "stage": "plain",
+      "revision": 1,
+      "actor": "codex",
+      "note": "Написана связная речь с развитием одного примера без юмористических вставок"
+    },
+    {
+      "utc": "2026-12-07T14:03:35+00:00",
+      "action": "snapshot",
+      "stage": "humor",
+      "revision": 1,
+      "actor": "codex",
+      "note": "Выбранный хук и смысловой переход встроены в полную речь; CS сохранён дословно"
+    },
+    {
+      "utc": "2026-12-07T14:04:40+00:00",
+      "action": "snapshot",
+      "stage": "final",
+      "revision": 1,
+      "actor": "codex",
+      "note": "Проверены связность, факты, монтаж и сохранение одобренного CS-хука; финальное ревью ожидается"
+    }
+  ],
+  "measurements": {
+    "human_minutes": null,
+    "waiting_minutes": null,
+    "cost": null,
+    "measured_reading_seconds": null,
+    "model_snapshot": null
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "id": "M1",
+  "source": "https://imgflip.com/memetemplate/129596363/Actually",
+  "path": "inputs/memes/M1.jpg",
+  "sha256": "a69238aa01364eaf0917cbd0ee91cae2b9974b72adcab01112bc7db4b8c76aae",
+  "description": "Карикатурный самодовольный человек в очках, подписи нет. Усиливает педантичную правоту рассказчика; не изображает конкретную девушку или документ.",
+  "search_log": "ackchyually → Actually",
+  "tool": "CUA in-app browser, pageAssets export",
+  "accessed": "2026-12-07",
+  "original_author": "unknown",
+  "montage": "Показать на «а я исправляю там запятые» до «должен быть прав», затем убрать перед развитием заметки. Новую подпись и звук не добавлять.",
+  "human_review": null
+}

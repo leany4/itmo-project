@@ -1,0 +1,237 @@
+{
+  "schema": 1,
+  "created_utc": "2026-12-22T20:25:33+00:00",
+  "mode": "auto",
+  "brief": {
+    "revision": 1,
+    "sha256": "f9e697541111c902e9a4b9e3a8873e7ee7476ce70b89f041b86695d128e8feeb",
+    "status": "current",
+    "archive": "history/brief/0001.md",
+    "actor": "codex"
+  },
+  "stages": {
+    "topics": {
+      "revision": 2,
+      "sha256": "08b48c807f713bcae81814fea2007975906338cb4f2285c1efd39276ec9d22e2",
+      "status": "current",
+      "archive": "history/topics/0002.md",
+      "actor": "codex",
+      "basis": {
+        "brief": 1
+      },
+      "choices": {}
+    },
+    "facts": {
+      "revision": 1,
+      "sha256": "591b5eb95cfb4b8dda2c5a3196d2e0754b9d7d0d5f49a0d1d0f4e22eb4fdf862",
+      "status": "current",
+      "archive": "history/facts/0001.md",
+      "actor": "codex",
+      "basis": {
+        "brief": 1,
+        "topics": 2
+      },
+      "choices": {
+        "topics": "T1"
+      }
+    },
+    "explanation": {
+      "revision": 1,
+      "sha256": "d8d355e8427b7dd286fde986caa9503d3b660254d8d54453f8ef8f9e311edad1",
+      "status": "current",
+      "archive": "history/explanation/0001.md",
+      "actor": "codex",
+      "basis": {
+        "brief": 1,
+        "topics": 2,
+        "facts": 1
+      },
+      "choices": {
+        "topics": "T1"
+      }
+    },
+    "story": {
+      "revision": 1,
+      "sha256": "f8e0d3660a96ad1fdbeb9e4e1e1d9009d3dd912c8549210e222908caef4cf44d",
+      "status": "current",
+      "archive": "history/story/0001.md",
+      "actor": "codex",
+      "basis": {
+        "brief": 1,
+        "topics": 2,
+        "facts": 1,
+        "explanation": 1
+      },
+      "choices": {
+        "topics": "T1"
+      }
+    },
+    "plain": {
+      "revision": 1,
+      "sha256": "180c58fad6941cbd098d29326e96d6007f6bfa647a5ab53237dd7ea17db70633",
+      "status": "current",
+      "archive": "history/plain/0001.md",
+      "actor": "codex",
+      "basis": {
+        "brief": 1,
+        "topics": 2,
+        "facts": 1,
+        "explanation": 1,
+        "story": 1
+      },
+      "choices": {
+        "topics": "T1",
+        "story": "S1"
+      }
+    },
+    "humor": {
+      "revision": 1,
+      "sha256": "93d4d93353868a091794fe8ea8519bb3070faf5b78269725a47fe68d6dde1936",
+      "status": "current",
+      "archive": "history/humor/0001.md",
+      "actor": "codex",
+      "basis": {
+        "brief": 1,
+        "topics": 2,
+        "facts": 1,
+        "explanation": 1,
+        "story": 1,
+        "plain": 1
+      },
+      "choices": {
+        "topics": "T1",
+        "story": "S1"
+      }
+    },
+    "final": {
+      "revision": 1,
+      "sha256": "fbde4841dc7566cd687ebe631375d27de7a38a16573db43604c4b0ff44e38455",
+      "status": "current",
+      "archive": "history/final/0001.md",
+      "actor": "codex",
+      "basis": {
+        "brief": 1,
+        "topics": 2,
+        "facts": 1,
+        "explanation": 1,
+        "story": 1,
+        "plain": 1,
+        "humor": 1
+      },
+      "choices": {
+        "topics": "T1",
+        "story": "S1"
+      }
+    }
+  },
+  "choices": {
+    "topics": {
+      "id": "T1",
+      "actor": "codex",
+      "revision": 2
+    },
+    "story": {
+      "id": "S1",
+      "actor": "codex",
+      "revision": 1
+    }
+  },
+  "approval": "pending",
+  "events": [
+    {
+      "utc": "2026-12-22T20:25:33+00:00",
+      "action": "snapshot",
+      "stage": "brief",
+      "revision": 1,
+      "actor": "codex",
+      "note": "Initial supplied brief"
+    },
+    {
+      "utc": "2026-12-22T20:26:01+00:00",
+      "action": "snapshot",
+      "stage": "topics",
+      "revision": 1,
+      "actor": "codex",
+      "note": "Repository smoke run: topics"
+    },
+    {
+      "utc": "2026-12-22T20:26:19+00:00",
+      "action": "snapshot",
+      "stage": "topics",
+      "revision": 2,
+      "actor": "codex",
+      "note": "Repository smoke run: topics"
+    },
+    {
+      "utc": "2026-12-22T20:26:19+00:00",
+      "action": "choose",
+      "stage": "topics",
+      "option": "T1",
+      "actor": "codex",
+      "note": "Selected by Codex in authorized auto example; not a human approval"
+    },
+    {
+      "utc": "2026-12-22T20:27:54+00:00",
+      "action": "snapshot",
+      "stage": "facts",
+      "revision": 1,
+      "actor": "codex",
+      "note": "Repository smoke run: facts"
+    },
+    {
+      "utc": "2026-12-22T20:28:45+00:00",
+      "action": "snapshot",
+      "stage": "explanation",
+      "revision": 1,
+      "actor": "codex",
+      "note": "Repository smoke run: explanation"
+    },
+    {
+      "utc": "2026-12-22T20:29:59+00:00",
+      "action": "snapshot",
+      "stage": "story",
+      "revision": 1,
+      "actor": "codex",
+      "note": "Repository smoke run: story"
+    },
+    {
+      "utc": "2026-12-22T20:29:59+00:00",
+      "action": "choose",
+      "stage": "story",
+      "option": "S1",
+      "actor": "codex",
+      "note": "Selected by Codex in authorized auto example; not a human approval"
+    },
+    {
+      "utc": "2026-12-22T20:30:58+00:00",
+      "action": "snapshot",
+      "stage": "plain",
+      "revision": 1,
+      "actor": "codex",
+      "note": "Repository smoke run: plain"
+    },
+    {
+      "utc": "2026-12-22T20:32:06+00:00",
+      "action": "snapshot",
+      "stage": "humor",
+      "revision": 1,
+      "actor": "codex",
+      "note": "Repository smoke run: humor"
+    },
+    {
+      "utc": "2026-12-22T20:34:10+00:00",
+      "action": "snapshot",
+      "stage": "final",
+      "revision": 1,
+      "actor": "codex",
+      "note": "Repository smoke run: final"
+    }
+  ],
+  "measurements": {
+    "human_minutes": null,
+    "waiting_minutes": null,
+    "cost": null,
+    "measured_reading_seconds": null,
+    "model_snapshot": null
+  }
+}

@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Сценарии SavelkoTeam</title><link rel="stylesheet" href="/style.css"><script src="/ui.js" defer></script></head>
+<body><main><h1>Сценарий образовательного рилса</h1><p>Один прикладной пример, цельная речь и отдельные указания для монтажа.</p>
+<form id="briefForm"><label>Модель<select id="modelProfile" name="model_profile" required><option value="">Загружаем настройки…</option></select></label><p id="modelNote" role="status"></p><label>О чём рассказать<textarea name="brief" required placeholder="Объясни, почему средний рейтинг скрывает отсутствие ответов"></textarea></label>
+<label>Тема, если уже выбрана<input name="topic"></label>
+<details><summary>Настройки и авторский хук</summary>
+<label>Аудитория<input name="audience" value="программисты"></label>
+<label>Что зритель уже знает<input name="prerequisites"></label>
+<label>Технический язык<select name="technical_level"><option value="plain">Простой</option><option value="foundations">Базовые термины</option><option value="practitioner">Профессиональный</option></select></label>
+<label>Глубина<select name="explanation_depth"><option value="mechanism">Как работает</option><option value="overview">Обзор</option><option value="tradeoffs">Ограничения и компромиссы</option></select></label>
+<label>Бюджет слов<input name="word_budget" value="110–150"></label>
+<label>Готовый хук<textarea name="author_hook"></textarea></label>
+<label><input type="checkbox" name="preserve_hook_verbatim"> Сохранить хук дословно</label>
+<label>Пожелания к юмору<input name="humor_notes"></label></details>
+<button>Создать сценарий</button></form>
+<p id="status" role="status" aria-live="polite"></p><p id="error" role="alert"></p>
+<section id="run" hidden><p><a id="permalink">Ссылка на этот запуск</a> · <button id="artifacts">Промежуточные материалы и история</button></p><div id="files"></div>
+<p id="runModel"></p><h2 id="title"></h2><div id="speech"></div><p id="review"></p><div id="downloads"></div>
+<h2>Картинка к хуку</h2><p id="memeStatus"></p><p>Посмотрите кандидата и выбирайте только при совпадении с шуткой. Источник указан у изображения.</p><div id="candidates"></div>
+<button id="memes">Повторить подбор</button>
+<h2>Для монтажа</h2><pre id="montage"></pre>
+<details><summary>Факты и предупреждения</summary><pre id="facts"></pre><pre id="warnings"></pre></details>
+<form id="reviseForm"><label>Что изменить в финале<textarea name="feedback" required></textarea></label><button>Создать новую версию</button></form>
+<button id="retry">Продолжить после ошибки</button><button id="fromFacts">Вернуться к фактам</button>
+</section></main></body></html>

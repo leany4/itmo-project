@@ -1,0 +1,13 @@
+{
+  "id": "M1",
+  "source": "https://imgflip.com/memetemplate/163193330/paniked-hamster",
+  "path": "inputs/memes/M1.jpg",
+  "sha256": "144166cc96d23f34e94783a0614f43758c9e161c651f9c6b9a33de16f205c773",
+  "description": "Испуганный хомяк с открытым ртом и поднятыми лапами. Подписи нет, сверху белое поле. Усиливает подозрение о краже несуществующего утюга; утюг не изображён.",
+  "search_log": "Imgflip panik kalm panik: трёхпанельный шаблон с пустыми полями отклонён; panik → Extreem panik отклонён за пустые поля → paniked hamster выбран из той же выдачи",
+  "tool": "CUA in-app browser, pageAssets export",
+  "accessed": "2026-12-07",
+  "original_author": "unknown",
+  "montage": "Показать на «Теперь лежу и думаю» до «его спиздила». Убрать перед техническим переходом. Новая подпись и звук не нужны; белое поле можно убрать при монтаже, исходник сохранён.",
+  "human_review": null
+}

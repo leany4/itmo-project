@@ -1,0 +1,30 @@
+{
+  "runs": [
+    {
+      "slug": "etag",
+      "words": 119,
+      "meme_sha256": "a69238aa01364eaf0917cbd0ee91cae2b9974b72adcab01112bc7db4b8c76aae",
+      "all_stages_current": true,
+      "approval": "pending"
+    },
+    {
+      "slug": "atomic",
+      "words": 127,
+      "meme_sha256": "4e7f8921d9c3a973f325b44bf7bb74ba9e9eaa195435a9e85f88da1c0f057292",
+      "all_stages_current": true,
+      "approval": "pending"
+    },
+    {
+      "slug": "leak",
+      "words": 126,
+      "meme_sha256": "c6b0bcbe4e6476bb87ad2cf0ab42e4786abc42e7809f5edb466b4edd7db689bd",
+      "all_stages_current": true,
+      "approval": "pending"
+    }
+  ],
+  "checkpoint_unchanged": true,
+  "new_image_hashes": true,
+  "speech_exports_match": true,
+  "preimage_inputs_preserved": true,
+  "quality": "awaiting human review"
+}

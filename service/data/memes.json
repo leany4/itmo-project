@@ -1,0 +1,18 @@
+{
+  "adapter": "local_fixture",
+  "entries": [{
+    "id": "kate-roll-safe",
+    "description": "Улыбающийся мужчина касается пальцем виска",
+    "caption": "",
+    "source_url": "https://imgflip.com/memetemplate/Roll-Safe-Think-About-It",
+    "file": "roll-safe.jpg",
+    "preview_url": null,
+    "asset_url": null,
+    "collected_at": "2026-12-07",
+    "published_at": null,
+    "author": null,
+    "publication_terms": "unknown",
+    "allow_export": false,
+    "reused_from": "kate/runs/repo-smoke-2026-12-22-null-rating/inputs/memes/M1.jpg"
+  }]
+}

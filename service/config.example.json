@@ -1,0 +1,30 @@
+{
+  "runs_dir": "workspace/runs",
+  "prompts_dir": "prompts",
+  "meme_catalog": "data/memes.json",
+  "meme_endpoint": "",
+  "reference_catalogs": ["../leanya/reels-scenarios/catalog.json"],
+  "own_runs_dirs": ["../kate/runs"],
+  "reference_limit": 3,
+  "default_model_profile": "gpt",
+  "model_profiles": {
+    "gpt": {
+      "label": "GPT · OpenAI",
+      "provider": "openai",
+      "model": "",
+      "model_env": "OPENAI_MODEL",
+      "key_env": "OPENAI_API_KEY",
+      "timeout": 120,
+      "json_mode": true
+    },
+    "gemini": {
+      "label": "Gemini · Google",
+      "provider": "gemini",
+      "model": "",
+      "model_env": "GEMINI_MODEL",
+      "key_env": "GEMINI_API_KEY",
+      "timeout": 120,
+      "json_mode": true
+    }
+  }
+}

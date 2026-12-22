@@ -1,0 +1,2 @@
+# Preserve pinned runs and SHA256 manifests across Windows/Linux checkouts.
+* -text
